@@ -95,6 +95,11 @@ Autorización para publicar y programar: **vigente** (Iván autoriza publicar y 
 | 2026-11-13 (vie) | Reel de los órganos | ¿Qué hace tu hígado con un refresco al día? | 18:00 | reels/2026-11-13-refresco-higado (reel-voz.mp4, 36,5 s) | 420553461 · voces Kokoro, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-11-14 (sáb) | Recorte de YouTube (cap. 1, 2.º recorte) | ¿Se puede frenar la diabetes tipo 2? | 11:00 | reels/2026-11-14-frenar-diabetes (reel.mp4, 41 s) | 420553501 · etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-11-16 (lun) | Mito o realidad (movido del 19/10 por las series, decisión de Iván del 12/10) | ¿El azúcar moreno es mejor que el blanco? | 10:00 | posts/2026-10-19-azucar-moreno | 393940824 (reel con todas las diapositivas seguidas, 12/10; antes 393675755, carrusel de vídeos) (antes 393114051) · animado con narrador y subtítulos, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-11-16 (lun) | Reel (carrusel animado) · Serie suplementos 4/4 | Quemagrasas, colágeno y proteína en polvo: ¿funcionan? | 18:00 | posts/2026-11-16-suplementos-4 (animado/reel.mp4) | 428681046 · narrador, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-11-18 (mié) | Reel (carrusel animado) · Serie salsas 4/6 | Salsa barbacoa casera, sin bote y en 15 minutos | 18:00 | posts/2026-11-18-salsa-barbacoa (animado/reel.mp4) | 428681081 · narrador, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-11-20 (vie) | Reel de los órganos | ¿Zumo de naranja o naranja entera? | 18:00 | reels/2026-11-20-zumo-naranja (reel-voz.mp4, 30,2 s) | 428681129 · etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-11-21 (sáb) | Recorte de YouTube (cap. 1, 3.er recorte) | ¿Por qué se agota el páncreas? | 11:00 | reels/2026-11-21-pancreas-agotado | 428681177 · etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-11-23 (lun) | Reel de los órganos («Tus órganos hablan») | ¿Dormir poco te sube el azúcar? | 18:00 | reels/2026-11-23-dormir-poco (reel-voz.mp4, 31,3 s) | 437351883 · voces Kokoro, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-12-02 (mié) | Receta sencilla (movido del 21/10 por las series, decisión de Iván del 12/10) | Arroz salteado con verduras y huevo | 10:00 | posts/2026-10-21-arroz-salteado | 393940881 (reel con todas las diapositivas seguidas, 12/10; antes 393675795, carrusel de vídeos) (antes 393118665) · animado con narrador y subtítulos, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 
 Reels de la semana: reel con voz (voz real de Iván, subtítulos palabra a palabra e ilustraciones propias), guiones en voz/GUIONES.md. Sustituyen a los reels automáticos sin voz en las mismas publicaciones de Metricool (ver tabla); los reel.mp4 sin voz se conservan como respaldo.
@@ -163,6 +168,22 @@ Los reels tienen tema propio y no repiten ningún carrusel (decisión de Iván, 
 
 Cupo de noviembre en Metricool: 10 de 18 (6 publicadas + 4 de esta semana; aparte, el borrador 410841624). El cap. 2 de YouTube (SII, previsto el 13/11) **no está hecho**: falta dibujar colon, intestino delgado, cerebro y microbiota.
 
+## Plan · semana del 23 nov (tarea del domingo 22/11)
+| Día | Hora | Pieza | Estado |
+|---|---|---|---|
+| Lun 23/11 | 18:00 | Órganos «¿Dormir poco te sube el azúcar?» (`reels/2026-11-23-dormir-poco`) | programado · 437351883 |
+| Mié 25/11 | 18:00 | (salsa rosa, 5/6) | **no se programa: cupo de noviembre lleno** |
+| Vie 27/11 | 18:00 | (órganos) | **no se programa: cupo de noviembre lleno** |
+| Sáb 28/11 | 11:00 | Anuncio de Cinco Colores | programado · 430173362 |
+
+**Cupo de noviembre: 18 de 18 (tope de Iván; el límite de Metricool es 20).** Contadas con `getScheduledPosts` el 22/11: 2 de YouTube (1/11), 15 reels/posts de Instagram del 2 al 21/11 (incluye dos que no estaban en el plan: Nutri-Score del 9/11, 421421225, y el carrusel de Cinco Colores del 15/11, 429072157), Cinco Colores del 28/11 y el reel del lunes 23. El borrador 410841624 (azúcar moreno) no cuenta. **El lunes 30/11 tampoco se puede programar** (sigue siendo noviembre); la próxima publicación posible es el martes 1/12. El 2/12 (mié, 10:00) ya hay un reel antiguo programado (arroz salteado, 393940881) con la frase fija de la web que la norma del 30/10 quitó: la tarea del 29/11 debe revisarlo (texto y hora 18:00).
+
+## Métricas · semana del 16 nov (consultadas el 22/11/2026)
+- Órganos «¿Zumo o naranja entera?» (vie 20): **119 de alcance**, 138 reproducciones, 0 me gusta; más de 3 s: 33 %. Salsa barbacoa (mié): 23 de alcance, 2 me gusta, 1 guardado. Suplementos 4/4 (lun): **8 de alcance**. Recorte del páncreas (sáb 21): aún sin datos (1 de alcance).
+- Semana del 9/11 ya cerrada: órganos «refresco e hígado» **251 de alcance, 9 me gusta, 3 envíos** (1,2 por cada 100: primera vez que se pasa la meta) y 50 % de más de 3 s; recorte «¿frenar la diabetes?» 124; Nutri-Score 111 y 52 %; alioli 33; vitaminas 25.
+- Seguidores: 41-42 (+2-3 desde el 8/11). Envíos solo en el reel del hígado.
+- Lectura: los órganos siguen llegando 5-15 veces más que las series; las series ya terminan (suplementos acabó y la salsa rosa no entra por el cupo). Desde diciembre, lunes y viernes de órganos y el miércoles un tema del nicho con gancho de pregunta (tipo Nutri-Score, que retuvo el 52 %), no recetas.
+
 ## Anuncio de Cinco Colores · sábados alternos 11:00 (Iban, 16/11/2026)
 | Fecha | Hora | Pieza | Estado |
 |---|---|---|---|
@@ -200,7 +221,7 @@ Desde el 19/10, los carruseles de los lunes son la **serie de suplementos** y lo
 | 2026-11-11 (mié) | Salsas 3/6 (movido por el cupo) | Alioli de yogur | programado (420553432) |
 | 2026-11-18 (mié) | Salsas 4/6 | Salsa barbacoa casera | por hacer |
 | — | (fuera de la serie) | ¿El azúcar moreno es mejor que el blanco? | borrador en Metricool (410841624), sin fecha |
-| 2026-11-25 (mié) | Salsas 5/6 (última por la norma del relanzamiento) | Salsa rosa (cóctel) de yogur | por hacer |
+| 2026-11-25 (mié) | Salsas 5/6 (última por la norma del relanzamiento) | Salsa rosa (cóctel) de yogur | no sale: cupo de noviembre lleno (22/11) |
 | — | Salsas 6/6 | Salsa César de yogur | sin hueco (la serie acaba el 25/11) |
 | 2026-12-02 (mié) | (fin de la serie) | Arroz salteado con verduras y huevo | programado (393940881 (reel con todas las diapositivas seguidas, 12/10; antes 393675795, carrusel de vídeos)) |
 
@@ -246,6 +267,9 @@ Desde el 19/10, los carruseles de los lunes son la **serie de suplementos** y lo
 - Serie salsas 3: alioli de yogur (11/11)
 - Órganos: ¿qué hace tu hígado con un refresco al día? (13/11)
 - Recorte cap. 1: ¿se puede frenar la diabetes tipo 2? (14/11)
+- Serie suplementos 4: quemagrasas, colágeno y proteína (16/11) · serie salsas 4: barbacoa casera (18/11)
+- Órganos: ¿zumo o naranja entera? (20/11) · recorte cap. 1: ¿por qué se agota el páncreas? (21/11)
+- Órganos: ¿dormir poco te sube el azúcar? (23/11)
 
 ## Banco de temas
 
