@@ -54,6 +54,9 @@ const ESTADOS = {
   // Reel «zumo o naranja entera»: el zumo llega de golpe; con la fibra de la naranja, poco a poco
   zumo:        { grasa: 1, higadoGraso: 0, puerta: 0.35, glucosas: 12, llaves: 2, cansancio: 0, inflama: 0, animo: { pancreas: 'agobiado', higado: 'normal', musculo: 'normal', grasa: 'normal', insulina: 'agobiado', glucosa: 'pillo' } },
   naranja:     { grasa: 1, higadoGraso: 0, puerta: 1, glucosas: 5, llaves: 0, cansancio: 0, inflama: 0, animo: { pancreas: 'feliz', higado: 'feliz', musculo: 'feliz', grasa: 'feliz', insulina: 'feliz', glucosa: 'feliz' } },
+  // Reel «dormir poco y el azúcar»: tras una noche corta el músculo responde peor a la insulina; con buen sueño, todo fluye
+  trasnoche:   { grasa: 1, higadoGraso: 0, puerta: 0.3, glucosas: 11, llaves: 2, cansancio: 0.4, inflama: 0, animo: { pancreas: 'agobiado', higado: 'normal', musculo: 'agotado', grasa: 'normal', insulina: 'preocupado', glucosa: 'pillo' } },
+  descanso:    { grasa: 1, higadoGraso: 0, puerta: 1, glucosas: 4, llaves: 0, cansancio: 0, inflama: 0, animo: { pancreas: 'feliz', higado: 'feliz', musculo: 'feliz', grasa: 'feliz', insulina: 'feliz', glucosa: 'feliz' } },
   solucion:    { grasa: 1.05, higadoGraso: 0.15, puerta: 1, glucosas: 4, llaves: 0, cansancio: 0, inflama: 0, animo: { pancreas: 'feliz', higado: 'feliz', musculo: 'fuerte', grasa: 'feliz', insulina: 'feliz', glucosa: 'feliz' } },
 };
 
@@ -226,7 +229,7 @@ function etiqueta(x, y, txt, color) {
 }
 
 function fondo(id) {
-  const tono = { intro: '#fff3d6', sano: '#e8f7ef', resistencia: '#fff0dc', agotado: '#ffe4e0', solucion: '#e6f4ff', pico: '#ffe4e0', paseo: '#e8f7ef' }[id] || '#fff8ea';
+  const tono = { intro: '#fff3d6', sano: '#e8f7ef', resistencia: '#fff0dc', agotado: '#ffe4e0', solucion: '#e6f4ff', pico: '#ffe4e0', paseo: '#e8f7ef', trasnoche: '#e9e6f7', descanso: '#e8f7ef' }[id] || '#fff8ea';
   return `<defs><pattern id="puntos" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="4" fill="#1d1a1f" opacity=".07"/><circle cx="19" cy="19" r="4" fill="#1d1a1f" opacity=".07"/></pattern>
     <radialGradient id="foco"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
     <rect width="${W}" height="${H}" fill="${tono}"/><rect width="${W}" height="${H}" fill="url(#puntos)"/>

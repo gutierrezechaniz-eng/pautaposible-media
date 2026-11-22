@@ -1,0 +1,45 @@
+{
+ "titulo": "Dormir poco y tu azúcar",
+ "vertical": true,
+ "gancho": "¿Dormir poco te sube el azúcar?",
+ "cierre": "Tus órganos te explican lo que comes",
+ "camara": 950,
+ "escenas": [
+  {
+   "id": "trasnoche",
+   "lineas": [
+    [
+     "musculo",
+     "Anoche dormiste cinco horas, y hoy estoy flojo. La insulina llama a mi puerta y casi no la oigo.",
+     "NOCHE CORTA"
+    ],
+    [
+     "glucosa",
+     "Así que nos quedamos más rato en la sangre después del desayuno."
+    ],
+    [
+     "pancreas",
+     "Y a mí me toca fabricar más insulina para lo mismo."
+    ]
+   ]
+  },
+  {
+   "id": "descanso",
+   "lineas": [
+    [
+     "insulina",
+     "Con una buena noche, todo es más fácil. Llamo y el músculo me abre a la primera.",
+     "DORMIR TAMBIÉN CUENTA"
+    ],
+    [
+     "narrador",
+     "En estudios, unas pocas noches cortas bastan para que el cuerpo responda peor a la insulina."
+    ],
+    [
+     "narrador",
+     "Dormir bien también cuida tu azúcar. Mándaselo a quien presume de dormir cinco horas."
+    ]
+   ]
+  }
+ ]
+}
