@@ -1,0 +1,24 @@
+{
+ "titulo": "Tu hígado y las cañas del finde",
+ "vertical": true,
+ "gancho": "¿Tu hígado y las cañas del finde?",
+ "cierre": "Tus órganos te explican lo que comes",
+ "camara": 950,
+ "escenas": [
+  {
+   "id": "canas",
+   "lineas": [
+    ["higado", "Llegan las cañas del viernes y lo dejo todo. El alcohol es lo primero que tengo que limpiar.", "ALCOHOL PRIMERO"],
+    ["higado", "Y mientras tanto, la grasa se me va quedando dentro."],
+    ["narrador", "Beber mucho y a menudo llena de grasa el hígado, y al principio casi nunca avisa."]
+   ]
+  },
+  {
+   "id": "sinalcohol",
+   "lineas": [
+    ["higado", "La buena noticia: si bebes menos, o lo dejas, esa grasa puede ir bajando en unas semanas.", "MENOS ALCOHOL"],
+    ["narrador", "Para tu hígado, cuanto menos alcohol, mejor. Mándaselo a quien dice que solo bebe los findes."]
+   ]
+  }
+ ]
+}

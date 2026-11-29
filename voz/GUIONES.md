@@ -6,9 +6,11 @@
 > - **Revisión antes de publicar (Iván, 12/10/2026), obligatoria:** antes de programar o cambiar algo en Metricool, comprueba que (1) el formato es el correcto: lo que lleva narrador va como REEL con un único vídeo; (2) el vídeo final se ve y se oye de principio a fin: duración esperada, audio presente y sin bucles ni silencios largos, y capturas de varios momentos (inicio, mitad y cierre) donde cambie la imagen y los subtítulos se lean; (3) el texto, la hora, la portada, la colaboradora e `isAiGenerated` son los correctos; (4) después de programar, `getScheduledPosts` devuelve lo esperado (tipo REEL, un solo vídeo). Si algo falla, no lo programes: avisa a Iván.
 > - Los textos de voz se siguen escribiendo en `voz/GUIONES.md` (los lee el narrador). Si reescribes ese archivo, conserva esta nota al principio.
 
-# Guiones de voz · semana del 9 de noviembre de 2026
-Los lee el narrador «santa» (decisión de Iván del 11/10): no hace falta grabar nada. Desde el relanzamiento (30/10) martes y jueves no hay publicación; aquí quedan los textos narrados de la semana.
-## Reel del lunes 9 · ¿Si una vitamina es buena, más es mejor? (suplementos 3/4)
-> ¿Si una vitamina es buena, más es mejor? No: algunas se acumulan. Las vitaminas A, D, E y K se disuelven en grasa y lo que sobra se guarda en el hígado y en la grasa. La EFSA marca un tope al día, y con la comida es muy difícil llegar: el exceso viene casi siempre del bote. Si te la han pautado, sigue la pauta. Más no es mejor. Mándaselo a quien toma vitaminas por si acaso.
-## Reel del viernes 13 · ¿Qué hace tu hígado con un refresco al día? (órganos)
-> ¡Venimos del refresco! Una lata normal trae unos treinta y cinco gramos de azúcar. Y lo que sobra le toca al hígado: si le llega azúcar de más un día tras otro, lo convierte en grasa y se la guarda dentro. Así empieza muchas veces el hígado graso, que casi nunca avisa. Si cambias el hábito, puede ir soltando esa grasa. Mándaselo a quien no perdona su refresco en la comida.
+# Guiones de voz · semana del 30 de noviembre de 2026
+Los dice el narrador «santa» y las voces de los órganos (decisión de Iván del 11/10): no hace falta grabar nada. El lunes 30 no hay publicación (cupo de noviembre lleno); martes y jueves tampoco. Los diálogos completos están en el `guion.json` de cada reel.
+## Reel del miércoles 2 · ¿Importa el orden en que comes? (órganos)
+> ¡Empiezas por el pan y los macarrones, y entramos todas de golpe en la sangre! Y al páncreas le toca soltar insulina a toda prisa. Pero si empiezas por la ensalada y el pollo, la fibra y la proteína frenan la subida. En estudios pequeños, comer la verdura y la proteína antes que el pan o la pasta bajó el pico de glucosa después de comer. Mismo plato, otro orden. Mándaselo a quien siempre empieza por el pan.
+## Reel del viernes 4 · ¿Tu hígado y las cañas del finde? (órganos)
+> Llegan las cañas del viernes y el hígado lo deja todo: el alcohol es lo primero que tiene que limpiar. Y mientras tanto, la grasa se le va quedando dentro. Beber mucho y a menudo llena de grasa el hígado, y al principio casi nunca avisa. Si bebes menos, o lo dejas, esa grasa puede ir bajando en unas semanas. Cuanto menos alcohol, mejor. Mándaselo a quien dice que solo bebe los findes.
+## Reel del sábado 5 · ¿Qué pasa en tu cuerpo después de comer? (recorte del cap. 1)
+> Recorte del capítulo 1 de YouTube («Un cuerpo sano, después de comer»): voces ya grabadas en el capítulo.

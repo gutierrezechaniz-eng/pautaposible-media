@@ -1,0 +1,25 @@
+{
+ "titulo": "El orden del plato y tu azúcar",
+ "vertical": true,
+ "gancho": "¿Importa el orden en que comes?",
+ "cierre": "Tus órganos te explican lo que comes",
+ "camara": 950,
+ "escenas": [
+  {
+   "id": "panprimero",
+   "lineas": [
+    ["glucosa", "¡Empiezas por el pan y los macarrones, y entramos todas de golpe en la sangre!", "PRIMERO EL PAN"],
+    ["pancreas", "Y a mí me toca soltar insulina a toda prisa para frenar el pico."]
+   ]
+  },
+  {
+   "id": "verduraprimero",
+   "lineas": [
+    ["insulina", "Pero si empiezas por la ensalada y el pollo, la fibra y la proteína frenan la subida.", "PRIMERO LA VERDURA"],
+    ["glucosa", "Así llego poco a poco, y nadie se agobia."],
+    ["narrador", "En estudios pequeños, comer la verdura y la proteína antes que el pan o la pasta bajó el pico de glucosa después de comer."],
+    ["narrador", "Mismo plato, otro orden. Mándaselo a quien siempre empieza por el pan."]
+   ]
+  }
+ ]
+}

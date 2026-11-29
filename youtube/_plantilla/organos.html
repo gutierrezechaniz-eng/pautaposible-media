@@ -57,6 +57,12 @@ const ESTADOS = {
   // Reel «dormir poco y el azúcar»: tras una noche corta el músculo responde peor a la insulina; con buen sueño, todo fluye
   trasnoche:   { grasa: 1, higadoGraso: 0, puerta: 0.3, glucosas: 11, llaves: 2, cansancio: 0.4, inflama: 0, animo: { pancreas: 'agobiado', higado: 'normal', musculo: 'agotado', grasa: 'normal', insulina: 'preocupado', glucosa: 'pillo' } },
   descanso:    { grasa: 1, higadoGraso: 0, puerta: 1, glucosas: 4, llaves: 0, cansancio: 0, inflama: 0, animo: { pancreas: 'feliz', higado: 'feliz', musculo: 'feliz', grasa: 'feliz', insulina: 'feliz', glucosa: 'feliz' } },
+  // Reel «el orden del plato»: empezar por el pan sube la glucosa de golpe; empezar por verdura y proteína la frena
+  panprimero:  { grasa: 1, higadoGraso: 0, puerta: 0.35, glucosas: 13, llaves: 3, cansancio: 0, inflama: 0, animo: { pancreas: 'agobiado', higado: 'normal', musculo: 'normal', grasa: 'normal', insulina: 'agobiado', glucosa: 'pillo' } },
+  verduraprimero: { grasa: 1, higadoGraso: 0, puerta: 1, glucosas: 5, llaves: 1, cansancio: 0, inflama: 0, animo: { pancreas: 'feliz', higado: 'feliz', musculo: 'feliz', grasa: 'feliz', insulina: 'feliz', glucosa: 'feliz' } },
+  // Reel «el hígado y las cañas del finde»: el hígado prioriza el alcohol y acumula grasa; con menos alcohol, la va soltando
+  canas:       { grasa: 1.05, higadoGraso: 1, puerta: 0.6, glucosas: 6, llaves: 1, cansancio: 0, inflama: 0.5, animo: { pancreas: 'normal', higado: 'agobiado', musculo: 'normal', grasa: 'preocupado', insulina: 'preocupado', glucosa: 'normal' } },
+  sinalcohol:  { grasa: 1, higadoGraso: 0.2, puerta: 1, glucosas: 4, llaves: 0, cansancio: 0, inflama: 0, animo: { pancreas: 'feliz', higado: 'feliz', musculo: 'feliz', grasa: 'feliz', insulina: 'feliz', glucosa: 'feliz' } },
   solucion:    { grasa: 1.05, higadoGraso: 0.15, puerta: 1, glucosas: 4, llaves: 0, cansancio: 0, inflama: 0, animo: { pancreas: 'feliz', higado: 'feliz', musculo: 'fuerte', grasa: 'feliz', insulina: 'feliz', glucosa: 'feliz' } },
 };
 
