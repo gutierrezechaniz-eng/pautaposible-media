@@ -100,7 +100,9 @@ Autorización para publicar y programar: **vigente** (Iván autoriza publicar y 
 | 2026-11-20 (vie) | Reel de los órganos | ¿Zumo de naranja o naranja entera? | 18:00 | reels/2026-11-20-zumo-naranja (reel-voz.mp4, 30,2 s) | 428681129 · etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-11-21 (sáb) | Recorte de YouTube (cap. 1, 3.er recorte) | ¿Por qué se agota el páncreas? | 11:00 | reels/2026-11-21-pancreas-agotado | 428681177 · etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-11-23 (lun) | Reel de los órganos («Tus órganos hablan») | ¿Dormir poco te sube el azúcar? | 18:00 | reels/2026-11-23-dormir-poco (reel-voz.mp4, 31,3 s) | 437351883 · voces Kokoro, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
-| 2026-12-02 (mié) | Receta sencilla (movido del 21/10 por las series, decisión de Iván del 12/10) | Arroz salteado con verduras y huevo | 10:00 | posts/2026-10-21-arroz-salteado | 393940881 (reel con todas las diapositivas seguidas, 12/10; antes 393675795, carrusel de vídeos) (antes 393118665) · animado con narrador y subtítulos, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-02 (mié) | Reel de los órganos (sustituye al arroz salteado, que no sale: el miércoles pasa al nicho) | ¿Importa el orden en que comes? | 18:00 | reels/2026-12-02-orden-plato (reel-voz.mp4, 30,6 s) | 446184736 (misma publicación que el arroz salteado 393940881, actualizada el 29/11) · voces Kokoro, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-04 (vie) | Reel de los órganos | ¿Tu hígado y las cañas del finde? | 18:00 | reels/2026-12-04-higado-canas (reel-voz.mp4, 31,3 s) | 446184785 · voces Kokoro, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-05 (sáb) | Recorte de YouTube (cap. 1, 4.º recorte) | ¿Qué pasa en tu cuerpo después de comer? | 11:00 | reels/2026-12-05-cuerpo-sano-comer (reel.mp4, 34,7 s) | 446184823 · etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 
 Reels de la semana: reel con voz (voz real de Iván, subtítulos palabra a palabra e ilustraciones propias), guiones en voz/GUIONES.md. Sustituyen a los reels automáticos sin voz en las mismas publicaciones de Metricool (ver tabla); los reel.mp4 sin voz se conservan como respaldo.
 
@@ -168,6 +170,21 @@ Los reels tienen tema propio y no repiten ningún carrusel (decisión de Iván, 
 
 Cupo de noviembre en Metricool: 10 de 18 (6 publicadas + 4 de esta semana; aparte, el borrador 410841624). El cap. 2 de YouTube (SII, previsto el 13/11) **no está hecho**: falta dibujar colon, intestino delgado, cerebro y microbiota.
 
+## Plan · semana del 30 nov (tarea del domingo 29/11)
+| Día | Hora | Pieza | Estado |
+|---|---|---|---|
+| Lun 30/11 | 18:00 | — | **sin publicación: cupo de noviembre lleno** |
+| Mié 02/12 | 18:00 | Órganos «¿Importa el orden en que comes?» (`reels/2026-12-02-orden-plato`) | programado · 446184736 (sustituye al arroz salteado) |
+| Vie 04/12 | 18:00 | Órganos «¿Tu hígado y las cañas del finde?» (`reels/2026-12-04-higado-canas`) | programado · 446184785 |
+| Sáb 05/12 | 11:00 | Recorte del cap. 1 «¿Qué pasa en tu cuerpo después de comer?» (el cap. 2 sigue sin hacer) | programado · 446184823 |
+
+Cupo de diciembre: 3 de 18. El miércoles va en formato de los órganos y no como carrusel-guía: los órganos llegan 5-15 veces más lejos (ver métricas). Ya no quedan recortes nuevos del cap. 1 (los 4 apartados usados): el sábado 19/12 necesita el cap. 2 u otro formato.
+
+## Métricas · semana del 23 nov (consultadas el 29/11/2026)
+- Órganos «¿Dormir poco te sube el azúcar?» (lun 23): **141 de alcance**, 175 reproducciones, **0 me gusta y 0 envíos**; más de 3 s: 48 %. Cinco Colores (sáb 28, 1 día): 22 de alcance, 25 %. Recorte del páncreas (sáb 21) cerrado: 119 de alcance, 4 me gusta, 3 guardados, 23 %.
+- Semana del 16 cerrada: zumo o naranja 137 (33 %); barbacoa 29; suplementos 4/4, 9. Seguidores: **42** (+2 desde el 22/11). Envíos: 0 en toda la semana (meta más de 1 por cada 100).
+- Lectura: los órganos siguen siendo lo único que llega a más de 100 personas, pero nadie los comparte. Cambio: temas más «de mandar a alguien concreto» (el que empieza por el pan, el que solo bebe los findes) y el «mándaselo» también en la pregunta del texto. Ninguna pieza llega al 60 % de más de 3 s: probar el gancho como frase de un personaje que señale a alguien.
+
 ## Plan · semana del 23 nov (tarea del domingo 22/11)
 | Día | Hora | Pieza | Estado |
 |---|---|---|---|
@@ -223,7 +240,7 @@ Desde el 19/10, los carruseles de los lunes son la **serie de suplementos** y lo
 | — | (fuera de la serie) | ¿El azúcar moreno es mejor que el blanco? | borrador en Metricool (410841624), sin fecha |
 | 2026-11-25 (mié) | Salsas 5/6 (última por la norma del relanzamiento) | Salsa rosa (cóctel) de yogur | no sale: cupo de noviembre lleno (22/11) |
 | — | Salsas 6/6 | Salsa César de yogur | sin hueco (la serie acaba el 25/11) |
-| 2026-12-02 (mié) | (fin de la serie) | Arroz salteado con verduras y huevo | programado (393940881 (reel con todas las diapositivas seguidas, 12/10; antes 393675795, carrusel de vídeos)) |
+| 2026-12-02 (mié) | (fin de la serie) | Arroz salteado con verduras y huevo | no sale: el 29/11 su publicación pasó a «¿Importa el orden en que comes?» (446184736) |
 
 ## Temas usados
 
@@ -270,6 +287,8 @@ Desde el 19/10, los carruseles de los lunes son la **serie de suplementos** y lo
 - Serie suplementos 4: quemagrasas, colágeno y proteína (16/11) · serie salsas 4: barbacoa casera (18/11)
 - Órganos: ¿zumo o naranja entera? (20/11) · recorte cap. 1: ¿por qué se agota el páncreas? (21/11)
 - Órganos: ¿dormir poco te sube el azúcar? (23/11)
+- Órganos: ¿importa el orden en que comes? (verdura y proteína antes que el pan, 02/12) · ¿tu hígado y las cañas del finde? (alcohol e hígado graso, 04/12)
+- Recorte cap. 1: ¿qué pasa en tu cuerpo después de comer? (05/12; los 4 apartados del cap. 1 ya usados)
 
 ## Banco de temas
 
