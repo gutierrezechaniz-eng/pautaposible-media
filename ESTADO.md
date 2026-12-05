@@ -2,7 +2,7 @@
 
 Actualízalo al final de cada sesión: breve, con fecha. Lo que ya está hecho va al historial de `calendario.md`, no aquí.
 
-_Última actualización: domingo 29/11/2026_
+_Última actualización: sábado 05/12/2026_
 
 ## Hecho recientemente
 - 23/10: el pack UI UX Pro Max también está subido a la cuenta de claude.ai de Iván (vale en todas sus conversaciones).
@@ -38,6 +38,7 @@ _Última actualización: domingo 29/11/2026_
 - 30/10: **relanzamiento** (Iván: objetivo más me gusta y más seguidores; sigue el plan gratis de Metricool). Del 24 al 30/10 no salió nada: cupo de 20 posts/mes de Metricool agotado. Nueva norma arriba en `CLAUDE.md` y `calendario.md`: 4 piezas/semana (lun, mié, vie 18:00 y sáb 11:00), martes y jueves sin publicación, nicho tripa/azúcar/hígado/peso, sin la frase fija de la web. Plantilla de YouTube traída a main (`youtube/`) con modo vertical. Semana del 2/11 programada (ver `calendario.md`). Doc: https://claude.ai/artifact/P9msr4GjfHd1sL3xr2usSn
 
 ## Pendiente
+- 05/12: **nuevo rumbo (Iván): minipelículas**, 2 por semana (mié 18:00 y sáb 11:00) + Cinco Colores lunes alternos; norma arriba en `CLAUDE.md` y plan con datos y campaña 1 en `calendario.md`. Primera película: mié 9/12 (refresco un año). lemo-opuscar no se puede instalar en la nube (bloqueado): se usan sus guías de estilo leídas desde el scratchpad y nuestras plantillas. Cinco Colores del 12/12 pasa al lunes 14/12.
 - 22/11 (tarea del domingo): **cupo de noviembre lleno (18 de 18)**. Solo se programó el lunes 23 (órganos «¿Dormir poco te sube el azúcar?», 437351883); sábado 28 ya tenía Cinco Colores (430173362). Miércoles 25, viernes 27 y lunes 30 sin publicación. Estados `trasnoche` y `descanso` en `organos.html`.
 - 29/11 (tarea del domingo): semana del 30/11 programada (lunes 30 sin publicación por el cupo de noviembre): mié 2/12 órganos «¿Importa el orden en que comes?» (446184736, sustituye al arroz salteado en la misma publicación), vie 4/12 órganos «¿Tu hígado y las cañas del finde?» (446184785), sáb 5/12 4.º recorte del cap. 1 «¿Qué pasa en tu cuerpo después de comer?» (446184823). Cupo de diciembre: 3 de 18. Estados `panprimero`, `verduraprimero`, `canas` y `sinalcohol` en `organos.html`.
 - [ ] **Sábado 19/12 sin recorte posible:** los 4 apartados del cap. 1 ya se han usado. Hace falta el cap. 2 (SII) o decidir otro formato para ese sábado (12/12 y 26/12 son de Cinco Colores).

@@ -1,5 +1,14 @@
 # Calendario de contenido · @pautaposible
 
+> **MINIPELÍCULAS (Iván, 05/12/2026) · manda sobre la norma del relanzamiento de abajo en lo que choque.** «No quiero reels aburridos; no me importa que sean menos a la semana, pero sí mucho más dinámicos, vistosos y que funcionen. Temas que ayuden, eduquen y conciencien, no lecciones sueltas, siempre con información verificada.» Basado en lo que más seguidores y me gusta ha dado (ver «Plan de minipelículas» en `calendario.md`).
+> - **Semana (desde el 7/12):** 2 minipelículas, **miércoles 18:00 y sábado 11:00** (el sábado es el hueco que más ha dado: 392 de alcance). **Cinco Colores cada 15 días pasa al lunes 18:00** (14/12, 28/12, 11/1…). Nada más: ni series, ni recetas sueltas, ni recortes de YouTube salvo que haya capítulo nuevo. Máximo 3 publicaciones por semana; cupo de Metricool igual (18 al mes).
+> - **Qué es una minipelícula:** 30-45 s, vertical 1080×1920, con historia: (1) gancho en el primer segundo con imagen que ya se mueve y una frase que señala a alguien concreto («Si tú eres de los que…»); (2) lo que pasa dentro del cuerpo, contado con los personajes de los órganos y escenas que cambian cada 2-3 s (zoom, cortes, partículas, contadores, antes/después); (3) un dato verificado que sorprende; (4) un solo gesto que se puede hacer hoy; (5) «Mándaselo a quien…». Música/efectos suaves bajo la voz, subtítulos grandes palabra a palabra.
+> - **Temas:** campañas de 4 semanas que conciencian sobre un problema del nicho (azúcar, hígado, tripa, peso), no lecciones sueltas. Cada película tiene a quién mandarla.
+> - **Información verificada, obligatorio:** cada dato del guion con su fuente en `guion.md` (OMS, EFSA, AESAN, SEEN/SED, guías clínicas o revisiones; nada de blogs ni influencers). Si un dato no tiene fuente sólida, se quita. Nada de prometer resultados.
+> - **Cara y voz de Iván:** cuando haya créditos de ElevenLabs, gancho y cierre con su cara (HeyGen, encuadre abierto) y su voz clonada, como el Nutri-Score (el que más retuvo, 52 %); el resto con su voz o la de «santa».
+> - **Cómo se hacen:** dirección visual con los estilos de lemo-opuscar (sus `STYLE.md` y `DIRECTOR.md`, leídos de una copia en el scratchpad) y montaje con nuestras plantillas (`reels/_plantilla/render-iban.mjs`, `youtube/_plantilla` en vertical; Playwright + ffmpeg). En la nube no se puede ejecutar su instalador (lo bloquea el modo automático), así que no se usa su `setup.sh`. **Nunca copies los documentos de lemo-opuscar a este repo** (son CC BY-NC y el repo es público); las películas que salen son nuestras. Iván también lo tiene en su PC y puede pedir películas allí: el resultado se guarda en `reels/AAAA-MM-DD-tema/`.
+> - Sigue la revisión antes de publicar (vídeo de principio a fin, capturas, texto, REEL, `isAiGenerated`, colaboradora).
+
 > **RELANZAMIENTO (Iván, 30/10/2026) · OBJETIVO PRINCIPAL: MÁS ME GUSTA Y MÁS SEGUIDORES.** Manda sobre todo lo demás de este archivo, de `calendario.md` y de los prompts de las tareas automáticas (salvo la voz «santa» y la revisión antes de publicar, que siguen):
 > - **Cupo de Metricool (plan gratis, Iván no quiere pagar):** publica 20 posts al mes y se reinicia el día 1; si se pasa, falla con «You have reached your Metricool account limit» (del 24 al 30/10 no salió nada por esto). **Máximo 4 publicaciones por semana y 18 al mes.** Antes de programar, cuenta con `getScheduledPosts` las del mes. **YouTube también se publica por Metricool (canal conectado) y gasta cupo:** en noviembre van 2 de YouTube el 1/11 (cap. 1 410848121 y su Short 410848126) + 17 de Instagram = 19; el cap. 2 (13/11) llega a 20, así que el sábado 28/11 no lleva recorte. Vídeos largos de YouTube: `youtube/NN-tema/video.mp4` (comprimido, <100 MB) y `miniatura.jpg`. Las historias de Instagram, a mano.
 > - **Semana:** lunes 18:00 reel (serie de suplementos hasta el 16/11; después «Tus órganos hablan»); miércoles 18:00 (serie de salsas hasta el 25/11; después carrusel-guía animado publicado como reel); viernes 18:00 reel vertical de los órganos («¿Qué pasa en tu cuerpo si…?» o «Señales de que…»); sábado 11:00 recorte de un capítulo de YouTube, salvo **cada 15 días, que el sábado 11:00 va un anuncio de Cinco Colores** (juego familiar gratis de la web, pautaposible.es/cinco-colores/; pedido de Iván del 16/11): reel con narrador, enfoque educativo sobre los hábitos de los más pequeños, que se usa con las recetas de la web y que con cuenta calcula la ración de cada uno; un ángulo distinto cada vez (propuestas en `reels/2026-11-28-cinco-colores/`). Fechas: 28/11 (programado, 430173362), 12/12, 26/12, 9/1…; esos sábados no llevan recorte. **Martes y jueves no se publica:** la tarea de martes y jueves termina sin hacer nada. La tarea del domingo prepara y programa las 4 de la semana.
@@ -169,6 +178,26 @@ Los reels tienen tema propio y no repiten ningún carrusel (decisión de Iván, 
 | Sáb 14/11 | 11:00 | Recorte del cap. 1 «¿Se puede frenar la diabetes tipo 2?» (el cap. 2 aún no está hecho) | programado · 420553501 |
 
 Cupo de noviembre en Metricool: 10 de 18 (6 publicadas + 4 de esta semana; aparte, el borrador 410841624). El cap. 2 de YouTube (SII, previsto el 13/11) **no está hecho**: falta dibujar colon, intestino delgado, cerebro y microbiota.
+
+## Plan de minipelículas (05/12/2026, pedido de Iván: «básate en los reels que más seguidores y me gusta tienen»)
+**En qué se basa (datos propios de Metricool, oct-nov):**
+| Reel | Alcance | Me gusta / guardados / envíos | Más de 3 s |
+|---|---|---|---|
+| Recorte cap. 1 «¿Qué es la resistencia a la insulina?» (sáb 7/11, 11:00) | 392 | 14 / 15 / 3 | — |
+| Órganos «¿Qué hace tu hígado con un refresco al día?» | 251 | 9 / — / 3 (1,2 por 100) | 50 % |
+| Órganos «Caminar 10 min después de comer» | 151 | 2 / 3 / 0 | 48 % |
+| Órganos «¿Dormir poco te sube el azúcar?» | 141 | 0 / 0 / 0 | 48 % |
+| Nutri-Score con la cara y la voz de Iván | 111 | — | **52 %** |
+| Series de suplementos y salsas, recetas | 8-54 | 0-3 | 17-33 % |
+- Lo que funciona: personajes de los órganos contando qué pasa dentro del cuerpo con un hábito diario reconocible (refresco, paseo), el sábado por la mañana y la cara de Iván (más retención). Lo que se envía es lo que señala a alguien concreto («quien no perdona su refresco»). Lo que no: series largas, recetas y portadas estáticas.
+- Fuera de la cuenta: en un análisis de 1.000 publicaciones de 100 grandes cuentas de nutrición, el 81,5 % eran vídeos y la mayoría contenía desinformación (JMIR Formative Research 2026, https://pubmed.ncbi.nlm.nih.gov/43063485/): la información verificada es lo que nos diferencia. En una cuenta médica de Instagram, los vídeos más cortos y de promoción de la salud tuvieron más interacción, y animación o persona real no cambió el resultado (JMIR Med Educ 2026, https://mededu.jmir.org/2026/1/e79124). No hay un ranking público de reels de nutrición en español con cifras: para un estudio de cuentas parecidas (`/ig-viral`) hace falta leer Instagram en el navegador de Iván con él delante.
+
+**Campaña 1 · «El azúcar que no ves» (diciembre).** Temas propuestos, cada uno con fuentes por comprobar antes de guionizar:
+1. Un año de un refresco al día, dentro de tu cuerpo (secuela del más enviado). Mándaselo a quien no perdona su refresco.
+2. La prediabetes no duele: por qué tanta gente la tiene sin saberlo. Mándaselo a quien hace años que no se mira el azúcar.
+3. Qué le pasa a tu hígado en una semana de comidas de Navidad (sin culpa: qué hacer el día después). Mándaselo a quien encadena cenas.
+4. El azúcar escondido en lo «sano» (yogures, cereales, zumos): la etiqueta en 10 segundos. Mándaselo a quien compra lo «light».
+Después: campañas de hígado graso (enero), tripa/SII y microbiota, y peso sin dietas milagro.
 
 ## Plan · semana del 30 nov (tarea del domingo 29/11)
 | Día | Hora | Pieza | Estado |
