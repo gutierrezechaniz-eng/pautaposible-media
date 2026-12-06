@@ -112,6 +112,8 @@ Autorización para publicar y programar: **vigente** (Iván autoriza publicar y 
 | 2026-12-02 (mié) | Reel de los órganos (sustituye al arroz salteado, que no sale: el miércoles pasa al nicho) | ¿Importa el orden en que comes? | 18:00 | reels/2026-12-02-orden-plato (reel-voz.mp4, 30,6 s) | 446184736 (misma publicación que el arroz salteado 393940881, actualizada el 29/11) · voces Kokoro, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-12-04 (vie) | Reel de los órganos | ¿Tu hígado y las cañas del finde? | 18:00 | reels/2026-12-04-higado-canas (reel-voz.mp4, 31,3 s) | 446184785 · voces Kokoro, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-12-05 (sáb) | Recorte de YouTube (cap. 1, 4.º recorte) | ¿Qué pasa en tu cuerpo después de comer? | 11:00 | reels/2026-12-05-cuerpo-sano-comer (reel.mp4, 34,7 s) | 446184823 · etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-09 (mié) | Minipelícula 1 · campaña «El azúcar que no ves» 1/4 | Un año de un refresco al día, dentro de tu cuerpo | 18:00 | reels/2026-12-09-refresco-un-ano (pelicula.mp4, 44,6 s, 13 planos) | 456157038 · REEL, narrador y voces Kokoro, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-12 (sáb) | Minipelícula 2 · campaña «El azúcar que no ves» 2/4 | La prediabetes no duele | 11:00 | reels/2026-12-12-prediabetes-no-duele (pelicula.mp4, 40,3 s, 11 planos) | 456157071 · REEL, narrador y voces Kokoro, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 
 Reels de la semana: reel con voz (voz real de Iván, subtítulos palabra a palabra e ilustraciones propias), guiones en voz/GUIONES.md. Sustituyen a los reels automáticos sin voz en las mismas publicaciones de Metricool (ver tabla); los reel.mp4 sin voz se conservan como respaldo.
 
@@ -198,6 +200,20 @@ Cupo de noviembre en Metricool: 10 de 18 (6 publicadas + 4 de esta semana; apart
 3. Qué le pasa a tu hígado en una semana de comidas de Navidad (sin culpa: qué hacer el día después). Mándaselo a quien encadena cenas.
 4. El azúcar escondido en lo «sano» (yogures, cereales, zumos): la etiqueta en 10 segundos. Mándaselo a quien compra lo «light».
 Después: campañas de hígado graso (enero), tripa/SII y microbiota, y peso sin dietas milagro.
+
+## Plan · semana del 7 dic (tarea del domingo 06/12, primera semana de minipelículas)
+| Día | Hora | Pieza | Estado |
+|---|---|---|---|
+| Lun 07/12 | — | — | sin publicación (Cinco Colores va el lunes 14/12) |
+| Mié 09/12 | 18:00 | Minipelícula «Un año de un refresco al día, dentro de tu cuerpo» (`reels/2026-12-09-refresco-un-ano`) | programado · 456157038 |
+| Sáb 12/12 | 11:00 | Minipelícula «La prediabetes no duele» (`reels/2026-12-12-prediabetes-no-duele`) | programado · 456157071 |
+
+Cupo de diciembre: 5 de 18. Motor nuevo de minipelículas en `youtube/_plantilla` (`pelicula.js` + `musica.py`, ver `youtube/README.md`): planos que cambian cada 2-4 s (contadores, barra de la OMS, medidor de glucosa, antes y después, zoom a los órganos), subtítulos grandes palabra a palabra y música suave sintetizada. Sin cara ni voz clonada de Iván (no hay créditos de ElevenLabs/HeyGen). Próximas de la campaña: «Una semana de comidas de Navidad y tu hígado» (mié 16/12) y «El azúcar escondido en lo sano» (sáb 19/12, cubre el sábado sin recorte).
+
+## Métricas · semana del 30 nov (consultadas el 06/12/2026)
+- Órganos «¿Importa el orden en que comes?» (mié 2): **112 de alcance**, 126 reproducciones, 4 me gusta, 0 envíos; más de 3 s: 42 %. «¿Tu hígado y las cañas del finde?» (vie 4): **126**, 146 reproducciones, 0 me gusta, 0 envíos; 39 %. Recorte del sábado 5: aún sin datos.
+- Cerradas: «¿Dormir poco…?» 143 (48 %); Cinco Colores 31 (19 %); páncreas 121, 5 me gusta, 3 guardados. Seguidores: **43** (+1 en la semana). Envíos: 0 otra vez.
+- Lectura: los órganos con un solo escenario fijo se han estancado en 110-140 de alcance y el 40 % de más de 3 s, sin envíos. Confirma el cambio a minipelículas: gancho que se mueve desde el primer fotograma, un corte cada 2-4 s, un dato que sorprende con su fuente en pantalla y «Mándaselo a…» como plano final. Se medirá el 13/12 con la de Navidad ya preparada.
 
 ## Plan · semana del 30 nov (tarea del domingo 29/11)
 | Día | Hora | Pieza | Estado |
@@ -318,6 +334,8 @@ Desde el 19/10, los carruseles de los lunes son la **serie de suplementos** y lo
 - Órganos: ¿dormir poco te sube el azúcar? (23/11)
 - Órganos: ¿importa el orden en que comes? (verdura y proteína antes que el pan, 02/12) · ¿tu hígado y las cañas del finde? (alcohol e hígado graso, 04/12)
 - Recorte cap. 1: ¿qué pasa en tu cuerpo después de comer? (05/12; los 4 apartados del cap. 1 ya usados)
+- Minipelícula: un año de un refresco al día (35 g por lata, OMS 25 g, 12,8 kg al año, Malik 2010 +26 % de diabetes; gesto: agua con gas y limón, 09/12)
+- Minipelícula: la prediabetes no duele (Di@bet.es: casi la mitad no sabía que tenía diabetes; DPP −58 %; gesto: test FINDRISC, 12/12)
 
 ## Banco de temas
 
