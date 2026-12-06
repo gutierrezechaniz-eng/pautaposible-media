@@ -22,6 +22,9 @@ out = sys.argv[2]
 # Formato vertical (reels y Shorts): la voz empieza enseguida, sin rótulos de escena y con un cierre corto
 VERTICAL = bool(guion.get('vertical'))
 if VERTICAL: INICIO, FINAL, ROTULO, GAP_ESCENA = 0.3, 2.5, 0.0, 0.4
+# Minipelícula: la voz arranca casi en el primer fotograma y el último plano («Mándaselo a…») se queda 1,8 s
+PELICULA = bool(guion.get('pelicula'))
+if PELICULA: INICIO, FINAL, GAP, GAP_ESCENA = 0.12, 1.8, 0.25, 0.25
 os.makedirs(out, exist_ok=True)
 d = os.environ.get('TTS_MODELOS', '.') + '/kokoro-multi-lang-v1_0/'
 tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
@@ -50,7 +53,9 @@ for i, esc in enumerate(guion['escenas']):
     for j, (who, text, *pega) in enumerate(esc['lineas']):
         if j: parts.append(np.zeros(int(GAP * SR), np.float32)); t += GAP
         a = linea(who, text)
-        e['lineas'].append({'who': who, 'text': text, 'pega': pega[0] if pega else '', 'ini': round(t, 3), 'fin': round(t + len(a) / SR, 3)})
+        extra = pega[0] if pega else ''
+        plano = extra if isinstance(extra, (dict, list)) else None
+        e['lineas'].append({'who': who, 'text': text, 'pega': '' if plano is not None else extra, 'plano': plano, 'ini': round(t, 3), 'fin': round(t + len(a) / SR, 3)})
         parts.append(a); t += len(a) / SR
         print(f'{t:7.2f}  {who:9s} {text[:60]}', flush=True)
     parts.append(np.zeros(int(GAP_ESCENA * SR), np.float32)); t += GAP_ESCENA
@@ -73,6 +78,6 @@ env, prev = [], 0
 for v in np.clip(rms / p95, 0, 1):
     prev = 0.65 * v + 0.35 * prev if v > prev else 0.35 * v + 0.65 * prev
     env.append(round(float(prev), 3))
-json.dump({'dur': round(len(a) / SR, 3), 'fps': FPS, 'inicio': INICIO, 'final': FINAL, 'rotulo': ROTULO, 'titulo': guion['titulo'], 'subtitulo': guion.get('subtitulo', ''), 'vertical': VERTICAL, 'gancho': guion.get('gancho', ''), 'cierre': guion.get('cierre', ''),
+json.dump({'dur': round(len(a) / SR, 3), 'fps': FPS, 'inicio': INICIO, 'final': FINAL, 'rotulo': ROTULO, 'titulo': guion['titulo'], 'subtitulo': guion.get('subtitulo', ''), 'vertical': VERTICAL, 'pelicula': PELICULA, 'gancho': guion.get('gancho', ''), 'cierre': guion.get('cierre', ''),
            'escenas': escenas, 'env': env}, open(out + '/tiempos.json', 'w'), ensure_ascii=False)
 print('duración', round(len(a) / SR, 1), 's')

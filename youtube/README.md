@@ -37,3 +37,7 @@ Con `"vertical": true` en el guion sale un vídeo de 1080×1920: arriba el ganch
 | 07-10 | Reflujo, estreñimiento, colesterol, tensión y sal | enero-marzo |
 
 Cada capítulo da 3 recortes verticales (sábados en Instagram y Shorts en YouTube). Para personajes nuevos (colon, intestino delgado, cerebro, microbiota) hay que dibujarlos en `organos.html`.
+
+## Minipelículas (desde el 05/12/2026)
+
+Con `"pelicula": true` (y `"vertical": true`) en el guion sale una minipelícula de 30-45 s: cada línea lleva como tercer elemento un plano o una lista de planos que se reparten su tiempo (`pelicula.js`): `lata`, `organos` (`estado`, `de`, `foco`, `zoom`), `contador` (`a`, `sufijo`, `etiqueta`, `cubos`, `icono: "calendario"`), `barra` (`valor`, `limite`), `medidor` (glucosa en ayunas con zonas), `tarjetas` (cortes rápidos de palabras), `antesdespues` (hígado), `gesto` («Tu gesto de hoy», `icono: "movil"` o lata → vaso) y `mandar` («Mándaselo a…»). Todos admiten `titulo`, `color` y `fuente` (nota pequeña con la fuente del dato). Subtítulos grandes palabra a palabra, golpe de cámara y destello en cada corte. `render.mjs` llama a `musica.py`, que sintetiza música y efectos suaves bajo la voz (sin música de terceros) y deja `mezcla.wav`. Ejemplos: `reels/2026-12-09-refresco-un-ano/` y `reels/2026-12-12-prediabetes-no-duele/`.

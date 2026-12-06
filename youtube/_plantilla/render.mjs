@@ -2,7 +2,7 @@
 // node render.mjs <carpeta con tiempos.json y voz.wav> [salida.mp4]
 // Con SNAPS=5,30,… solo saca esos fotogramas en PNG (para revisar sin montar el vídeo).
 import { chromium } from 'playwright';
-import { spawn } from 'child_process';
+import { spawn, spawnSync } from 'child_process';
 import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
@@ -21,7 +21,15 @@ const FPS = cfg.fps;
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM || undefined });
 const page = await browser.newPage({ viewport: cfg.vertical ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
 await page.goto('file://' + path.join(dir, 'organos.html'));
-const dur = await page.evaluate((c) => window.setup(c), cfg);
+let dur, audio = path.join(src, 'voz.wav');
+if (cfg.pelicula) {
+  // Minipelícula: planos que cambian, subtítulos grandes y música suave (pelicula.js + musica.py)
+  await page.addScriptTag({ path: path.join(dir, 'pelicula.js') });
+  const r = await page.evaluate((c) => window.setupPelicula(c), cfg);
+  dur = r.dur;
+  fs.writeFileSync(path.join(src, 'cortes.json'), JSON.stringify(r.cortes));
+  console.log('planos', r.cortes.length, '· cortes', r.cortes.join(' '));
+} else dur = await page.evaluate((c) => window.setup(c), cfg);
 await page.evaluate(() => document.fonts.load('40px Bangers').then(() => document.fonts.load('700 40px "Comic Neue"')));
 const frames = Math.round(dur * FPS);
 
@@ -36,7 +44,11 @@ if (snaps.length) {
 }
 
 console.log('duración', dur, 's ·', frames, 'fotogramas');
-const ff = spawn(ffmpeg, ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(FPS), '-i', '-', '-i', path.join(src, 'voz.wav'),
+if (cfg.pelicula) {
+  const r = spawnSync('python3', [path.join(dir, 'musica.py'), src], { stdio: 'inherit' });
+  if (r.status === 0) audio = path.join(src, 'mezcla.wav'); else console.log('sin música: falló musica.py');
+}
+const ff = spawn(ffmpeg, ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(FPS), '-i', '-', '-i', audio,
   '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(FPS),
   '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', String(frames / FPS), '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
 const t0 = Date.now();

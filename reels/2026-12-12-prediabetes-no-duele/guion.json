@@ -1,0 +1,160 @@
+{
+ "titulo": "La prediabetes no duele",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {
+   "id": "gancho",
+   "lineas": [
+    [
+     "narrador",
+     "Si hace años que no te miras el azúcar, esto va por ti.",
+     {
+      "tipo": "medidor",
+      "de": 85,
+      "a": 112,
+      "titulo": "¿Hace años que no te miras el azúcar?",
+      "color": "#ffd166"
+     }
+    ],
+    [
+     "narrador",
+     "La prediabetes no duele. No avisa. No se nota.",
+     {
+      "tipo": "tarjetas",
+      "textos": [
+       "No duele",
+       "No avisa",
+       "No se nota"
+      ],
+      "icono": "silencio"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "prediabetes",
+   "lineas": [
+    [
+     "pancreas",
+     "Pero yo sí lo noto: cada día tengo que fabricar más insulina para que la glucosa entre.",
+     [
+      {
+       "tipo": "organos",
+       "estado": "prediabetes",
+       "de": "sano",
+       "foco": "pancreas",
+       "zoom": [
+        1.3,
+        1.8
+       ],
+       "color": "#ffd166"
+      },
+      {
+       "tipo": "organos",
+       "estado": "prediabetes",
+       "foco": "insulina",
+       "zoom": [
+        1.6,
+        2.1
+       ],
+       "color": "#ffd166",
+       "titulo": "Más y más insulina"
+      }
+     ]
+    ],
+    [
+     "glucosa",
+     "Y nosotras nos vamos quedando en la sangre, un poco más cada año.",
+     {
+      "tipo": "medidor",
+      "de": 95,
+      "a": 118,
+      "titulo": "Glucosa en ayunas",
+      "color": "#fff0dc",
+      "fuente": "Asociación Americana de Diabetes (ADA)"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "datos",
+   "lineas": [
+    [
+     "narrador",
+     "En España, casi la mitad de las personas con diabetes no sabía que la tenía.",
+     {
+      "tipo": "contador",
+      "a": 43,
+      "sufijo": " %",
+      "etiqueta": "de las personas con diabetes no lo sabía",
+      "color": "#ff8fab",
+      "fuente": "Estudio Di@bet.es, Diabetologia 2012"
+     }
+    ],
+    [
+     "narrador",
+     "La buena noticia: en un gran ensayo, con cambios de hábitos, el paso a diabetes bajó un cincuenta y ocho por ciento.",
+     [
+      {
+       "tipo": "organos",
+       "estado": "solucion",
+       "de": "prediabetes",
+       "foco": "musculo",
+       "zoom": [
+        1.2,
+        1.7
+       ],
+       "color": "#7fd6b5",
+       "titulo": "Comer mejor y moverse"
+      },
+      {
+       "tipo": "contador",
+       "a": 58,
+       "sufijo": " %",
+       "etiqueta": "menos casos de diabetes",
+       "color": "#7fd6b5",
+       "fuente": "Diabetes Prevention Program, NEJM 2002"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "gesto",
+   "lineas": [
+    [
+     "narrador",
+     "Tu gesto de hoy: haz el test FINDRISC. Ocho preguntas, dos minutos. Si sale alto, habla con tu médico.",
+     [
+      {
+       "tipo": "gesto",
+       "icono": "movil",
+       "titulo": "Test FINDRISC: 8 preguntas",
+       "peso": 1.5
+      },
+      {
+       "tipo": "tarjetas",
+       "textos": [
+        "¿Sale alto?",
+        "Habla con tu médico"
+       ],
+       "colores": [
+        "#bfe3ff",
+        "#7fd6b5"
+       ]
+      }
+     ]
+    ],
+    [
+     "narrador",
+     "Mándaselo a quien lleva años sin hacerse una analítica.",
+     {
+      "tipo": "mandar",
+      "quien": "quien lleva años sin hacerse una analítica"
+     }
+    ]
+   ]
+  }
+ ]
+}

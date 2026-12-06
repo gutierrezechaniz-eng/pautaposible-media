@@ -1,0 +1,181 @@
+{
+ "titulo": "Un año de un refresco al día, dentro de tu cuerpo",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {
+   "id": "gancho",
+   "lineas": [
+    [
+     "narrador",
+     "Si tú eres de los que no perdonan su refresco en la comida, mira esto.",
+     {
+      "tipo": "lata",
+      "titulo": "¿Un refresco al día?"
+     }
+    ],
+    [
+     "narrador",
+     "Una lata normal lleva unos treinta y cinco gramos de azúcar.",
+     {
+      "tipo": "contador",
+      "a": 35,
+      "sufijo": " g",
+      "etiqueta": "de azúcar en una lata",
+      "cubos": 18,
+      "color": "#bfe3ff"
+     }
+    ],
+    [
+     "narrador",
+     "Y la OMS aconseja, idealmente, no pasar de veinticinco al día.",
+     {
+      "tipo": "barra",
+      "valor": 35,
+      "limite": 25,
+      "unidad": "g",
+      "max": 40,
+      "titulo": "Lo ideal según la OMS",
+      "fuente": "OMS, guía de azúcares 2015"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "refresco",
+   "lineas": [
+    [
+     "glucosa",
+     "¡Llegamos todas de golpe a la sangre!",
+     {
+      "tipo": "organos",
+      "estado": "refresco",
+      "de": "sano",
+      "foco": "sangre",
+      "zoom": [
+       1.1,
+       1.6
+      ],
+      "color": "#ff8fab"
+     }
+    ],
+    [
+     "higado",
+     "Lo que sobra me toca a mí: lo convierto en grasa y me la guardo.",
+     [
+      {
+       "tipo": "organos",
+       "estado": "refresco",
+       "foco": "higado",
+       "zoom": [
+        1.3,
+        1.8
+       ],
+       "color": "#ffd166"
+      },
+      {
+       "tipo": "organos",
+       "estado": "higadograso",
+       "de": "refresco",
+       "foco": "higado",
+       "zoom": [
+        1.8,
+        2.3
+       ],
+       "color": "#ffd166",
+       "titulo": "Azúcar de más = grasa"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ano",
+   "lineas": [
+    [
+     "narrador",
+     "Ahora haz la cuenta de un año: más de doce kilos de azúcar.",
+     [
+      {
+       "tipo": "contador",
+       "a": 365,
+       "etiqueta": "latas en un año",
+       "icono": "calendario",
+       "grande": 230,
+       "color": "#e9e6f7"
+      },
+      {
+       "tipo": "contador",
+       "a": 12.8,
+       "decimales": 1,
+       "sufijo": " kg",
+       "etiqueta": "de azúcar en un año",
+       "cubos": 30,
+       "color": "#ff8fab"
+      }
+     ]
+    ],
+    [
+     "narrador",
+     "Uno o dos al día se asoció a un veintiséis por ciento más de riesgo de diabetes tipo dos. Lo vieron en más de trescientas mil personas.",
+     [
+      {
+       "tipo": "contador",
+       "de": 0,
+       "a": 26,
+       "sufijo": " %",
+       "etiqueta": "más riesgo de diabetes tipo 2",
+       "color": "#ffd166",
+       "fuente": "Malik y cols., Diabetes Care 2010",
+       "peso": 1.3
+      },
+      {
+       "tipo": "organos",
+       "estado": "resistencia",
+       "de": "higadograso",
+       "foco": "pancreas",
+       "zoom": [
+        1.2,
+        1.7
+       ],
+       "color": "#ffe4e0",
+       "titulo": "310.000 personas"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "agua",
+   "lineas": [
+    [
+     "higado",
+     "Lo bueno: con menos azúcar y más movimiento, puedo ir soltando esa grasa.",
+     {
+      "tipo": "antesdespues",
+      "antes": "Con refresco a diario",
+      "despues": "Cambiando el hábito",
+      "titulo": "Tu hígado puede mejorar",
+      "fuente": "Guía europea EASL-EASD-EASO 2024"
+     }
+    ],
+    [
+     "narrador",
+     "Tu gesto de hoy: cambia el refresco de la comida por agua con gas y limón.",
+     {
+      "tipo": "gesto",
+      "titulo": "Agua con gas y limón en la comida"
+     }
+    ],
+    [
+     "narrador",
+     "Mándaselo a quien no perdona su refresco.",
+     {
+      "tipo": "mandar",
+      "quien": "quien no perdona su refresco"
+     }
+    ]
+   ]
+  }
+ ]
+}
