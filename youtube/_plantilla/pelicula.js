@@ -83,6 +83,30 @@ function movil(t, s = 1, p = 1) {
   }
   return g + '</g>';
 }
+function etiquetaNutri(t, p) { // tabla nutricional con «Azúcares» resaltado
+  const k = ease((p - 0.25) / 0.3);
+  let g = `<g><rect x="-230" y="-300" width="460" height="560" rx="18" fill="#fff" stroke="${TINTA}" stroke-width="9"/>`;
+  g += `<text x="-200" y="-235" font-family="Bangers" font-size="50" fill="${TINTA}" letter-spacing="2">POR 100 G</text><path d="M-205,-210 H205" stroke="${TINTA}" stroke-width="8"/>`;
+  const filas = ['Energía', 'Grasas', 'Hidratos', 'de los cuales azúcares', 'Proteínas', 'Sal'];
+  filas.forEach((f, i) => {
+    const y = -150 + i * 72, az = i === 3;
+    if (az) g += `<rect x="-215" y="${y - 44}" width="430" height="64" rx="12" fill="#ffe066" opacity="${k}" stroke="${TINTA}" stroke-width="${5 * k}"/>`;
+    g += `<text x="-200" y="${y}" font-family="'Comic Neue'" font-weight="700" font-size="${az ? 34 : 36}" fill="${TINTA}">${f}</text><rect x="${az ? 120 : 110}" y="${y - 26}" width="${az ? 70 : 80}" height="14" rx="7" fill="${TINTA}" opacity=".3"/>`;
+  });
+  g += '</g>';
+  if (k > 0) g += `<g transform="translate(250 -90) rotate(-12) scale(${k})"><circle r="95" fill="#7fd6b5" stroke="${TINTA}" stroke-width="8"/><text y="-8" text-anchor="middle" font-family="Bangers" font-size="58" fill="${TINTA}">≤ 5 G</text><text y="42" text-anchor="middle" font-family="Bangers" font-size="34" fill="${TINTA}">= POCO</text></g>`;
+  return g;
+}
+function plato(t, p) { // plato normal con media de verdura + zapatilla de paseo
+  const k = ease((p - 0.2) / 0.35);
+  let g = `<g transform="translate(-60 0)"><circle r="250" fill="#fff" stroke="${TINTA}" stroke-width="10"/><circle r="200" fill="#f4f1ea" stroke="${TINTA}" stroke-width="5"/>`;
+  g += `<path d="M0,0 L0,-200 A200,200 0 0 0 0,200 Z" fill="#7fd6b5" stroke="${TINTA}" stroke-width="5"/>`;
+  g += `<path d="M0,0 L0,-200 A200,200 0 0 1 200,0 Z" fill="#ffb4a2" stroke="${TINTA}" stroke-width="5"/><path d="M0,0 L200,0 A200,200 0 0 1 0,200 Z" fill="#ffd166" stroke="${TINTA}" stroke-width="5"/>`;
+  for (let i = 0; i < 7; i++) g += `<circle cx="${-60 - rnd(i) * 100}" cy="${-120 + i * 38}" r="${16 + rnd(i + 3) * 10}" fill="#2e8b57" stroke="${TINTA}" stroke-width="4"/>`;
+  g += '</g>';
+  if (k > 0) g += `<g transform="translate(${lerp(500, 260, k)} 230) rotate(${Math.sin(t * 6) * 8}) scale(${0.9 * k})"><path d="M-110,20 C-110,-40 -60,-60 -20,-50 L40,-20 C80,-5 120,0 130,30 L130,55 L-110,55 Z" fill="#4f9df7" stroke="${TINTA}" stroke-width="8" stroke-linejoin="round"/><rect x="-115" y="50" width="250" height="26" rx="12" fill="#fff" stroke="${TINTA}" stroke-width="7"/><text x="10" y="-80" text-anchor="middle" font-family="Bangers" font-size="58" fill="${TINTA}">15 MIN</text></g>`;
+  return g;
+}
 function higadoSolo(graso, animo, t, boca = 0) {
   const st = { higadoGraso: graso, animo: { higado: animo } };
   return higado(st, boca, t, boca > 0);
@@ -111,6 +135,18 @@ const PLANO = {
     s += `<svg viewBox="${x} ${y} ${vw} ${vh}" width="${PV.w}" height="1300" preserveAspectRatio="xMidYMid slice" style="position:absolute;left:0;top:0">${escenario(t, st, l, () => 1)}</svg>`;
     s += `<div style="position:absolute;left:0;right:0;top:1300px;height:10px;background:${TINTA}"></div>`;
     if (o.titulo) s += rotuloGrande(o.titulo, 200, p, o.colorTitulo || '#fff', 96);
+    return s;
+  },
+  captura(o, p, t, d) { // captura real de la web dentro de un móvil, con zoom lento y desplazamiento
+    const W = 470, H = 1016, x0 = 540 - W / 2, y0 = 320, z = 1 + 0.08 * ease(p), dy = (o.baja || 0) * ease(p);
+    const ent = ease(p / 0.15), rot = (o.giro ?? -3) * (1 - ent * 0.6);
+    let s = `<svg width="${PV.w}" height="${PV.h}" style="position:absolute;inset:0">${fondoColor(o.color || '#bfe3ff', 'fk', t)}</svg>`;
+    s += `<div style="position:absolute;left:${x0 - 22}px;top:${y0 - 22}px;width:${W + 44}px;height:${H + 44}px;border-radius:64px;background:${TINTA};box-shadow:16px 16px 0 rgba(29,26,31,.35);transform:rotate(${rot}deg) scale(${0.85 + 0.15 * ent});overflow:hidden">
+      <div style="position:absolute;left:22px;top:22px;width:${W}px;height:${H}px;border-radius:44px;overflow:hidden;background:#fff">
+      <img src="${o.src}" style="position:absolute;left:0;top:${-dy}px;width:${W}px;transform:scale(${z});transform-origin:50% ${o.foco ?? 30}%"></div></div>`;
+    if (o.toque != null) { const kt = ((p - 0.45) / 0.25); if (kt > 0 && kt < 1) s += `<div style="position:absolute;left:${x0 + W * o.toque[0] - 50}px;top:${y0 + H * o.toque[1] - 50}px;width:100px;height:100px;border-radius:50%;border:8px solid #ffe066;transform:scale(${0.5 + kt});opacity:${1 - kt}"></div>`; }
+    if (o.titulo) s += rotuloGrande(o.titulo, 210, p, o.colorTitulo || '#fff', 96);
+    if (o.sello) s += `<div style="position:absolute;left:${o.selloX ?? 690}px;top:${o.selloY ?? 1040}px;transform:rotate(8deg) scale(${ease((p - 0.3) / 0.2)});padding:14px 30px 8px;background:#ffe066;border:7px solid ${TINTA};box-shadow:8px 8px 0 ${TINTA};font:400 62px/1 Bangers,sans-serif;letter-spacing:2px;color:${TINTA}">${txt(o.sello.toUpperCase())}</div>`;
     return s;
   },
   contador(o, p, t, d) {
@@ -187,6 +223,8 @@ const PLANO = {
     const k = ease((p - 0.2) / 0.35);
     let s = `<svg width="${PV.w}" height="${PV.h}" style="position:absolute;inset:0">${fondoColor('#7fd6b5', 'fg', t)}`;
     if (o.icono === 'movil') s += `<g transform="translate(540 900) rotate(${Math.sin(t * 2) * 3})">${movil(t, 1.25, ease(p / 0.8))}</g>`;
+    else if (o.icono === 'etiqueta') s += `<g transform="translate(500 920) rotate(${Math.sin(t * 2) * 2 - 2})">${etiquetaNutri(t, p)}</g>`;
+    else if (o.icono === 'plato') s += `<g transform="translate(540 900)">${plato(t, p)}</g>`;
     else {
       s += `<g transform="translate(${lerp(540, 300, k)} 900) scale(${lerp(1.1, 0.8, k)}) rotate(${-k * 12})" opacity="${1 - k * 0.6}">${lata(1, t, 1)}</g>`;
       if (k > 0) s += `<path d="M420,900 L600,900 M560,860 L610,900 L560,940" fill="none" stroke="${TINTA}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="${k}"/>`;
@@ -204,7 +242,7 @@ const PLANO = {
     s += avion(x, y, 1.3, -10) + '</svg>';
     s += `<div style="position:absolute;left:50%;top:300px;width:980px;transform:translate(-50%,-50%) rotate(-2deg) scale(${0.7 + 0.3 * k});text-align:center;font:400 104px/1 Bangers,sans-serif;letter-spacing:3px;color:#fff;-webkit-text-stroke:5px ${TINTA};text-shadow:9px 9px 0 ${TINTA}">MÁNDASELO A…</div>`;
     s += `<div style="position:absolute;left:50%;top:520px;width:920px;transform:translateX(-50%) rotate(1deg);text-align:center;padding:20px 30px 14px;background:#fff;border:7px solid ${TINTA};box-shadow:10px 10px 0 ${TINTA};font:400 72px/1.05 Bangers,sans-serif;letter-spacing:2px;opacity:${ease((p - 0.1) / 0.2)}">${txt((o.quien || '').toUpperCase())}</div>`;
-    s += `<div style="position:absolute;left:0;right:0;top:1180px;text-align:center;font:400 64px/1 Bangers,sans-serif;letter-spacing:4px;color:${TINTA};opacity:${ease((p - 0.3) / 0.2)}">SIGUE A @PAUTAPOSIBLE</div>`;
+    s += `<div style="position:absolute;left:0;right:0;top:1180px;text-align:center;font:400 64px/1 Bangers,sans-serif;letter-spacing:4px;color:${TINTA};opacity:${ease((p - 0.3) / 0.2)}">${txt((o.pie || 'Sigue a @pautaposible').toUpperCase())}</div>`;
     return s;
   },
 };

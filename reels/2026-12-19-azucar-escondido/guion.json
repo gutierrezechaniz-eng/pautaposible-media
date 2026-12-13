@@ -1,0 +1,142 @@
+{
+ "titulo": "El azúcar escondido en lo sano",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {
+   "id": "gancho",
+   "lineas": [
+    [
+     "narrador",
+     "Si tú eres de los que compra lo light pensando que no lleva azúcar, mira esto.",
+     {
+      "tipo": "tarjetas",
+      "textos": [
+       "Light",
+       "Natural",
+       "0 % grasa",
+       "¿Sin azúcar?"
+      ],
+      "colores": [
+       "#bfe3ff",
+       "#7fd6b5",
+       "#ffd166",
+       "#ff8fab"
+      ]
+     }
+    ],
+    [
+     "narrador",
+     "Light solo quiere decir un treinta por ciento menos de algo. No dice de qué.",
+     {
+      "tipo": "contador",
+      "a": 30,
+      "sufijo": " %",
+      "etiqueta": "menos de algo… no dice de qué",
+      "color": "#ffd166",
+      "fuente": "Reglamento (CE) 1924/2006"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "escondido",
+   "lineas": [
+    [
+     "glucosa",
+     "Y nosotras nos escondemos con otros nombres: jarabe de glucosa, dextrosa, concentrado de zumo.",
+     {
+      "tipo": "tarjetas",
+      "textos": [
+       "Jarabe de glucosa",
+       "Dextrosa",
+       "Concentrado de zumo"
+      ],
+      "colores": [
+       "#ff8fab",
+       "#ffd166",
+       "#bfe3ff"
+      ]
+     }
+    ],
+    [
+     "higado",
+     "Lo que sobra me llega a mí, y lo guardo como grasa.",
+     {
+      "tipo": "organos",
+      "estado": "higadograso",
+      "de": "sano",
+      "foco": "higado",
+      "zoom": [
+       1.3,
+       1.9
+      ],
+      "color": "#ffb4a2"
+     }
+    ],
+    [
+     "narrador",
+     "Para la OMS, el azúcar del zumo cuenta igual que el de la bollería. Un vaso ya pasa de la mitad de lo aconsejado al día.",
+     [
+      {
+       "tipo": "tarjetas",
+       "textos": [
+        "Zumo = azúcar libre"
+       ],
+       "colores": [
+        "#ffd166"
+       ],
+       "peso": 1.1
+      },
+      {
+       "tipo": "barra",
+       "valor": 17,
+       "limite": 25,
+       "max": 30,
+       "unidad": "g",
+       "titulo": "Un vaso de zumo (200 ml)",
+       "fuente": "OMS 2015 · USDA FoodData Central",
+       "peso": 1.2
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "gesto",
+   "lineas": [
+    [
+     "narrador",
+     "Tu gesto de hoy: gira el paquete. En la tabla, mira los azúcares: cinco gramos o menos por cada cien es poco.",
+     [
+      {
+       "tipo": "gesto",
+       "icono": "etiqueta",
+       "titulo": "Gira el paquete",
+       "peso": 1.5
+      },
+      {
+       "tipo": "tarjetas",
+       "textos": [
+        "5 g o menos por 100 g",
+        "= poco azúcar"
+       ],
+       "colores": [
+        "#7fd6b5",
+        "#bfe3ff"
+       ]
+      }
+     ]
+    ],
+    [
+     "narrador",
+     "Mándaselo a quien compra lo light.",
+     {
+      "tipo": "mandar",
+      "quien": "quien compra lo light"
+     }
+    ]
+   ]
+  }
+ ]
+}

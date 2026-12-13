@@ -23,6 +23,8 @@ const page = await browser.newPage({ viewport: cfg.vertical ? { width: 1080, hei
 await page.goto('file://' + path.join(dir, 'organos.html'));
 let dur, audio = path.join(src, 'voz.wav');
 if (cfg.pelicula) {
+  // Capturas: rutas relativas a la carpeta del reel (REEL=<carpeta>; si no, la de tiempos.json)
+  for (const e of cfg.escenas) for (const l of e.lineas) for (const o of [].concat(l.plano || [])) if (o && o.src && !o.src.startsWith('file:')) o.src = 'file://' + path.resolve(process.env.REEL || src, o.src);
   // Minipelícula: planos que cambian, subtítulos grandes y música suave (pelicula.js + musica.py)
   await page.addScriptTag({ path: path.join(dir, 'pelicula.js') });
   const r = await page.evaluate((c) => window.setupPelicula(c), cfg);
@@ -30,6 +32,10 @@ if (cfg.pelicula) {
   fs.writeFileSync(path.join(src, 'cortes.json'), JSON.stringify(r.cortes));
   console.log('planos', r.cortes.length, '· cortes', r.cortes.join(' '));
 } else dur = await page.evaluate((c) => window.setup(c), cfg);
+if (cfg.pelicula) await page.evaluate(async (c) => { // precarga de las capturas para que no salga ningún fotograma en blanco
+  const srcs = [...new Set(c.escenas.flatMap((e) => e.lineas.flatMap((l) => [].concat(l.plano || []).map((o) => o && o.src).filter(Boolean))))];
+  await Promise.all(srcs.map((u) => new Promise((ok) => { const i = new Image(); i.onload = i.onerror = ok; i.src = u; document.body.appendChild(Object.assign(i, { style: 'position:absolute;width:1px;opacity:0' })); })));
+}, cfg);
 await page.evaluate(() => document.fonts.load('40px Bangers').then(() => document.fonts.load('700 40px "Comic Neue"')));
 const frames = Math.round(dur * FPS);
 

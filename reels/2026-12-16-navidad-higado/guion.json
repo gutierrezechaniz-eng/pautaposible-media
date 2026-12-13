@@ -1,0 +1,149 @@
+{
+ "titulo": "Una racha de comidas de Navidad y tu hígado",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {
+   "id": "gancho",
+   "lineas": [
+    [
+     "narrador",
+     "Si este mes encadenas cena de empresa, comida familiar y turrón, esto va por ti.",
+     {
+      "tipo": "tarjetas",
+      "textos": [
+       "Cena de empresa",
+       "Comida familiar",
+       "Turrón",
+       "Y otra cena"
+      ],
+      "colores": [
+       "#ff8fab",
+       "#ffd166",
+       "#bfe3ff",
+       "#ffb4a2"
+      ]
+     }
+    ],
+    [
+     "higado",
+     "A mí no me asusta un día de fiesta. Me cansa la racha.",
+     {
+      "tipo": "organos",
+      "estado": "sano",
+      "foco": "higado",
+      "zoom": [
+       1.3,
+       1.9
+      ],
+      "color": "#ffd166"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "higadograso",
+   "lineas": [
+    [
+     "higado",
+     "Cuando sobra azúcar día tras día, lo convierto en grasa y me la quedo dentro.",
+     [
+      {
+       "tipo": "organos",
+       "estado": "higadograso",
+       "de": "sano",
+       "foco": "higado",
+       "zoom": [
+        1.4,
+        2.0
+       ],
+       "color": "#ffb4a2",
+       "titulo": "Azúcar que sobra"
+      },
+      {
+       "tipo": "organos",
+       "estado": "higadograso",
+       "foco": "glucosa",
+       "zoom": [
+        1.5,
+        1.9
+       ],
+       "color": "#ffb4a2",
+       "titulo": "… a grasa"
+      }
+     ]
+    ],
+    [
+     "narrador",
+     "En un estudio, tres semanas comiendo de más con dulces subieron la grasa del hígado un veintisiete por ciento. El peso, solo un dos.",
+     [
+      {
+       "tipo": "contador",
+       "a": 27,
+       "sufijo": " %",
+       "etiqueta": "más grasa en el hígado",
+       "color": "#ff8fab",
+       "fuente": "Sevastianova et al., Am J Clin Nutr 2012",
+       "peso": 4
+      },
+      {
+       "tipo": "contador",
+       "a": 2,
+       "sufijo": " %",
+       "etiqueta": "más de peso",
+       "color": "#bfe3ff",
+       "fuente": "Mismo estudio: 3 semanas, 16 personas",
+       "peso": 1
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "solucion",
+   "lineas": [
+    [
+     "higado",
+     "La buena noticia: si entre fiesta y fiesta me das días normales, esa grasa puede volver a bajar.",
+     {
+      "tipo": "antesdespues",
+      "antes": "RACHA",
+      "despues": "DÍAS NORMALES",
+      "titulo": "El hígado se recupera"
+     }
+    ],
+    [
+     "narrador",
+     "Tu gesto de hoy: el día después, nada de saltarte comidas. Un plato normal con verdura y un paseo de quince minutos.",
+     [
+      {
+       "tipo": "gesto",
+       "icono": "plato",
+       "titulo": "Plato normal + paseo",
+       "peso": 1.5
+      },
+      {
+       "tipo": "tarjetas",
+       "textos": [
+        "Sin saltarte comidas",
+        "Sin culpa"
+       ],
+       "colores": [
+        "#bfe3ff",
+        "#7fd6b5"
+       ]
+      }
+     ]
+    ],
+    [
+     "narrador",
+     "Mándaselo a quien encadena cenas estas fiestas.",
+     {
+      "tipo": "mandar",
+      "quien": "quien encadena cenas estas fiestas"
+     }
+    ]
+   ]
+  }
+ ]
+}

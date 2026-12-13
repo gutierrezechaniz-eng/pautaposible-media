@@ -1,0 +1,36 @@
+{
+ "titulo": "Cinco Colores: el juego de la nevera",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {"id": "gancho", "lineas": [
+   ["narrador", "Si en tu casa la verdura es una batalla, prueba esto.",
+    {"tipo": "tarjetas", "textos": ["¿Verdura?", "¡Puaj!", "Prueba esto"], "colores": ["#7fd6b5", "#ff8fab", "#ffd166"]}],
+   ["narrador", "Cinco Colores: un juego gratis para que los peques coman variado.",
+    {"tipo": "captura", "src": "capturas/pagina.jpg", "titulo": "Cinco Colores", "sello": "Gratis", "color": "#ffd166"}]
+  ]},
+  {"id": "juego", "lineas": [
+   ["narrador", "Cada ración llena una casilla de su color: verdura, fruta, cereal, proteína y grasa buena.",
+    [{"tipo": "captura", "src": "capturas/tablero.jpg", "titulo": "Una casilla por ración", "color": "#bfe3ff", "peso": 1.2},
+     {"tipo": "tarjetas", "textos": ["Verdura", "Fruta", "Cereal", "Proteína", "Grasa buena"], "colores": ["#7fd6b5", "#ff8fab", "#ffd166", "#ffb4a2", "#bfe3ff"], "peso": 1.3}]],
+   ["narrador", "Imprime el tablero, pégalo en la nevera y que lo marquen ellos.",
+    {"tipo": "captura", "src": "capturas/imprimir.jpg", "titulo": "Para la nevera", "sello": "PDF gratis", "color": "#7fd6b5", "giro": 3}],
+   ["narrador", "Los refrescos y la bollería restan. Y el domingo, hay campeón.",
+    [{"tipo": "captura", "src": "capturas/fichas-negras.jpg", "titulo": "El picoteo resta", "color": "#ff8fab"},
+     {"tipo": "captura", "src": "capturas/marcador.jpg", "titulo": "¡Campeón!", "color": "#ffd166", "giro": 3}]]
+  ]},
+  {"id": "aprenden", "lineas": [
+   ["narrador", "Mientras juegan, aprenden qué es una ración, sin báscula.",
+    {"tipo": "captura", "src": "capturas/raciones.jpg", "titulo": "Sin báscula", "color": "#bfe3ff", "baja": 120}],
+   ["narrador", "La AESAN aconseja al menos cinco raciones de fruta y verdura al día.",
+    {"tipo": "contador", "a": 5, "etiqueta": "raciones de fruta y verdura al día", "color": "#7fd6b5", "fuente": "AESAN, recomendaciones dietéticas 2022"}],
+   ["narrador", "¿No sabéis qué cocinar? Usad las recetas de la web. Y con una cuenta gratis, calcula la ración de cada uno.",
+    [{"tipo": "captura", "src": "capturas/recetas.jpg", "titulo": "Recetas", "color": "#ffd166"},
+     {"tipo": "captura", "src": "capturas/app-receta.jpg", "titulo": "Su ración", "sello": "Cuenta gratis", "color": "#ffb4a2", "giro": 3}]]
+  ]},
+  {"id": "cierre", "lineas": [
+   ["narrador", "Mándaselo a quien tiene niños en casa.",
+    {"tipo": "mandar", "quien": "quien tiene niños en casa", "pie": "pautaposible.es/cinco-colores"}]
+  ]}
+ ]
+}
