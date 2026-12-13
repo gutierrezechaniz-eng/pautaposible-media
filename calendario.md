@@ -114,6 +114,9 @@ Autorización para publicar y programar: **vigente** (Iván autoriza publicar y 
 | 2026-12-05 (sáb) | Recorte de YouTube (cap. 1, 4.º recorte) | ¿Qué pasa en tu cuerpo después de comer? | 11:00 | reels/2026-12-05-cuerpo-sano-comer (reel.mp4, 34,7 s) | 446184823 · etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-12-09 (mié) | Minipelícula 1 · campaña «El azúcar que no ves» 1/4 | Un año de un refresco al día, dentro de tu cuerpo | 18:00 | reels/2026-12-09-refresco-un-ano (pelicula.mp4, 44,6 s, 13 planos) | 456157038 · REEL, narrador y voces Kokoro, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-12-12 (sáb) | Minipelícula 2 · campaña «El azúcar que no ves» 2/4 | La prediabetes no duele | 11:00 | reels/2026-12-12-prediabetes-no-duele (pelicula.mp4, 40,3 s, 11 planos) | 456157071 · REEL, narrador y voces Kokoro, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-14 (lun) | Cinco Colores (anuncio 2, ahora en lunes) | El juego de la nevera: imprímelo y que lo marquen ellos | 18:00 | reels/2026-12-14-cinco-colores-nevera (pelicula.mp4, 39,7 s, 12 planos con capturas en un móvil) | 465990666 · REEL, narrador «santa», música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-16 (mié) | Minipelícula 3 · campaña «El azúcar que no ves» 3/4 | Una racha de comidas de Navidad y tu hígado | 18:00 | reels/2026-12-16-navidad-higado (pelicula.mp4, 42,0 s, 10 planos) | 465990702 · REEL, narrador y voz Kokoro del hígado, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-19 (sáb) | Minipelícula 4 · campaña «El azúcar que no ves» 4/4 | El azúcar escondido en lo sano (lo «light» y la etiqueta) | 11:00 | reels/2026-12-19-azucar-escondido (pelicula.mp4, 36,6 s, 9 planos) | 465990760 · REEL, narrador y voces Kokoro, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 
 Reels de la semana: reel con voz (voz real de Iván, subtítulos palabra a palabra e ilustraciones propias), guiones en voz/GUIONES.md. Sustituyen a los reels automáticos sin voz en las mismas publicaciones de Metricool (ver tabla); los reel.mp4 sin voz se conservan como respaldo.
 
@@ -200,6 +203,20 @@ Cupo de noviembre en Metricool: 10 de 18 (6 publicadas + 4 de esta semana; apart
 3. Qué le pasa a tu hígado en una semana de comidas de Navidad (sin culpa: qué hacer el día después). Mándaselo a quien encadena cenas.
 4. El azúcar escondido en lo «sano» (yogures, cereales, zumos): la etiqueta en 10 segundos. Mándaselo a quien compra lo «light».
 Después: campañas de hígado graso (enero), tripa/SII y microbiota, y peso sin dietas milagro.
+
+## Plan · semana del 14 dic (tarea del domingo 13/12)
+| Día | Hora | Pieza | Estado |
+|---|---|---|---|
+| Lun 14/12 | 18:00 | Cinco Colores «El juego de la nevera» (`reels/2026-12-14-cinco-colores-nevera`) | programado · 465990666 |
+| Mié 16/12 | 18:00 | Minipelícula «Una racha de comidas de Navidad y tu hígado» (`reels/2026-12-16-navidad-higado`) | programado · 465990702 |
+| Sáb 19/12 | 11:00 | Minipelícula «El azúcar escondido en lo sano» (`reels/2026-12-19-azucar-escondido`) | programado · 465990760 |
+
+Cupo de diciembre: 8 de 18. Cinco Colores se hace ya con el motor de minipelículas (plano nuevo `captura`: capturas reales del juego dentro de un móvil, sellos «Gratis», «PDF gratis», «Cuenta gratis»), porque el anuncio 1 en pantalla completa solo retuvo al 19 %. Con el sábado 19 se cierra la campaña 1. Próximas: lun 28/12 Cinco Colores (ángulo: «¿cuánto es una ración para un niño?»); desde el mié 23/12, campaña 2 «Hígado graso» (enero), por ejemplo «Tu hígado no duele: hígado graso, la enfermedad silenciosa» y «Qué le pasa al hígado cuando dejas el alcohol en enero».
+
+## Métricas · semana del 7 dic (consultadas el 13/12/2026)
+- Minipelícula «Un año de un refresco al día» (mié 9): **135 de alcance**, 167 reproducciones, 2 me gusta, **1 envío**; más de 3 s: **49,6 %** (los órganos de escenario fijo de la semana anterior: 37-42 %). «La prediabetes no duele» (sáb 12, 1 día): 129, 146 reproducciones, 2 me gusta; 39,5 %.
+- Semana anterior cerrada: recorte del sábado 5 «¿Qué pasa en tu cuerpo después de comer?» 178 (el mejor), 4 me gusta, 1 guardado; orden del plato 117; cañas 138 (0 me gusta). Seguidores: **42** (43 el 7/12: −1).
+- Lectura: la primera minipelícula retiene más (casi 50 % pasa de 3 s, cerca del mejor, 52 %) y vuelve a tener un envío, pero el alcance no sube (130-135) y no llegan seguidores. Cambios de esta semana: portada con el dato que sorprende (27 %, 30 %) o con el juego en el móvil, en vez del primer fotograma, y Cinco Colores con el mismo motor. Pendiente para la próxima: que el primer fotograma ya lleve el rótulo (ahora entra en 0,3 s y el fotograma 0 sale solo con el fondo). Se mide el 20/12; si en 2 semanas el alcance sigue en 130, probar el reel de prueba (TRIAL_REEL) o la cara de Iván.
 
 ## Plan · semana del 7 dic (tarea del domingo 06/12, primera semana de minipelículas)
 | Día | Hora | Pieza | Estado |
@@ -336,6 +353,9 @@ Desde el 19/10, los carruseles de los lunes son la **serie de suplementos** y lo
 - Recorte cap. 1: ¿qué pasa en tu cuerpo después de comer? (05/12; los 4 apartados del cap. 1 ya usados)
 - Minipelícula: un año de un refresco al día (35 g por lata, OMS 25 g, 12,8 kg al año, Malik 2010 +26 % de diabetes; gesto: agua con gas y limón, 09/12)
 - Minipelícula: la prediabetes no duele (Di@bet.es: casi la mitad no sabía que tenía diabetes; DPP −58 %; gesto: test FINDRISC, 12/12)
+- Cinco Colores 2: el juego de la nevera (imprimir el tablero, aprender qué es una ración; AESAN 5 raciones de fruta y verdura, 14/12)
+- Minipelícula: una racha de comidas de Navidad y tu hígado (Sevastianova 2012: +27 % de grasa en el hígado y +2 % de peso en 3 semanas; gesto: el día después, sin saltarse comidas, plato normal y paseo de 15 min, 16/12)
+- Minipelícula: el azúcar escondido en lo sano («light» = 30 % menos de algo, Reglamento 1924/2006; nombres del azúcar; OMS: el zumo cuenta; gesto: ≤ 5 g de azúcares por 100 g es poco, 19/12)
 
 ## Banco de temas
 

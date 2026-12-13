@@ -2,7 +2,7 @@
 
 Actualízalo al final de cada sesión: breve, con fecha. Lo que ya está hecho va al historial de `calendario.md`, no aquí.
 
-_Última actualización: domingo 06/12/2026_
+_Última actualización: domingo 13/12/2026_
 
 ## Hecho recientemente
 - 23/10: el pack UI UX Pro Max también está subido a la cuenta de claude.ai de Iván (vale en todas sus conversaciones).
@@ -38,6 +38,7 @@ _Última actualización: domingo 06/12/2026_
 - 30/10: **relanzamiento** (Iván: objetivo más me gusta y más seguidores; sigue el plan gratis de Metricool). Del 24 al 30/10 no salió nada: cupo de 20 posts/mes de Metricool agotado. Nueva norma arriba en `CLAUDE.md` y `calendario.md`: 4 piezas/semana (lun, mié, vie 18:00 y sáb 11:00), martes y jueves sin publicación, nicho tripa/azúcar/hígado/peso, sin la frase fija de la web. Plantilla de YouTube traída a main (`youtube/`) con modo vertical. Semana del 2/11 programada (ver `calendario.md`). Doc: https://claude.ai/artifact/P9msr4GjfHd1sL3xr2usSn
 
 ## Pendiente
+- 13/12 (tarea del domingo): semana del 14/12 programada: lun 14 Cinco Colores «El juego de la nevera» (465990666, ya con el motor de minipelículas y capturas reales en un móvil, plano nuevo `captura`), mié 16 «Una racha de comidas de Navidad y tu hígado» (465990702), sáb 19 «El azúcar escondido en lo sano» (465990760, cierra la campaña 1). Todo REEL, `isAiGenerated`, colaboradora. Cupo de diciembre: 8 de 18. Métricas del 7/12 en `calendario.md` (refresco: 135 de alcance, 49,6 % pasa de 3 s, 1 envío; seguidores 42). El prompt de la tarea del domingo sigue pidiendo carruseles y que Iván grabe: se ha seguido la norma del 05/12 y no se le pide grabar. **Conviene actualizar el prompt de la tarea.** Siguiente: mié 23 y sáb 26, campaña 2 «Hígado graso»; lun 28 Cinco Colores (ración para un niño). Mejora pendiente del motor: rótulo visible ya en el fotograma 0.
 - 06/12 (tarea del domingo): **primeras minipelículas programadas**: mié 9/12 «Un año de un refresco al día» (456157038) y sáb 12/12 «La prediabetes no duele» (456157071), REEL, `isAiGenerated`, colaboradora. Motor nuevo en `youtube/_plantilla/pelicula.js` + `musica.py` (ver `youtube/README.md`). El prompt de la tarea del domingo sigue pidiendo carruseles y textos para grabar: se ha seguido la norma del 05/12 (manda sobre el prompt). Conviene actualizar el prompt de la tarea. Lun 14/12: Cinco Colores (por hacer); mié 16/12 y sáb 19/12: películas 3 y 4 de la campaña.
 - 05/12: **nuevo rumbo (Iván): minipelículas**, 2 por semana (mié 18:00 y sáb 11:00) + Cinco Colores lunes alternos; norma arriba en `CLAUDE.md` y plan con datos y campaña 1 en `calendario.md`. Primera película: mié 9/12 (refresco un año). lemo-opuscar no se puede instalar en la nube (bloqueado): se usan sus guías de estilo leídas desde el scratchpad y nuestras plantillas. Cinco Colores del 12/12 pasa al lunes 14/12.
 - 22/11 (tarea del domingo): **cupo de noviembre lleno (18 de 18)**. Solo se programó el lunes 23 (órganos «¿Dormir poco te sube el azúcar?», 437351883); sábado 28 ya tenía Cinco Colores (430173362). Miércoles 25, viernes 27 y lunes 30 sin publicación. Estados `trasnoche` y `descanso` en `organos.html`.
