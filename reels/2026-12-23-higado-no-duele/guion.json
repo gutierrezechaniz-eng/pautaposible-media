@@ -1,0 +1,30 @@
+{
+ "titulo": "Tu hígado no duele",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {"id": "gancho", "lineas": [
+   ["narrador", "Si tú eres de los que piensa que su hígado está bien porque no le duele, escucha esto.",
+    {"tipo": "tarjetas", "textos": ["No me duele", "Me encuentro bien", "Estaré sano", "¿Seguro?"], "colores": ["#bfe3ff", "#7fd6b5", "#ffd166", "#ff8fab"]}],
+   ["higado", "Yo casi nunca aviso. Puedo ir llenándome de grasa durante años sin que notes nada.",
+    [{"tipo": "organos", "estado": "higadograso", "de": "sano", "foco": "higado", "zoom": [1.3, 2.0], "color": "#ffb4a2", "titulo": "Sin dolor"},
+     {"tipo": "organos", "estado": "higadograso", "foco": "higado", "zoom": [2.0, 2.3], "color": "#ffb4a2", "titulo": "Sin síntomas"}]]
+  ]},
+  {"id": "dato", "lineas": [
+   ["narrador", "En el mundo, tres de cada diez adultos tienen hígado graso.",
+    {"tipo": "contador", "a": 30, "sufijo": " %", "etiqueta": "de los adultos tiene hígado graso", "color": "#ffd166", "fuente": "Younossi et al., Hepatology 2023 (92 estudios)"}],
+   ["narrador", "Es más frecuente con diabetes tipo 2, barriga o la tensión alta.",
+    {"tipo": "tarjetas", "textos": ["Diabetes tipo 2", "Barriga", "Tensión alta"], "colores": ["#ff8fab", "#ffd166", "#bfe3ff"]}],
+   ["higado", "Y ojo: unas enzimas del hígado normales en la analítica no me descartan.",
+    {"tipo": "organos", "estado": "higadograso", "foco": "higado", "zoom": [1.6, 2.1], "color": "#e9e6f7", "titulo": "Enzimas normales ≠ sano", "fuente": "Guía EASL-EASD-EASO 2024"}]
+  ]},
+  {"id": "solucion", "lineas": [
+   ["higado", "La buena noticia: con hábitos, esa grasa puede bajar.",
+    {"tipo": "antesdespues", "antes": "CON GRASA", "despues": "CON HÁBITOS", "titulo": "Se puede revertir"}],
+   ["narrador", "Tu gesto de hoy: en tu próxima visita, pregúntale a tu médico: ¿cómo está mi hígado?",
+    {"tipo": "gesto", "icono": "analitica", "titulo": "Pregunta por tu hígado"}],
+   ["narrador", "Mándaselo a quien dice que está sano porque no le duele nada.",
+    {"tipo": "mandar", "quien": "quien dice que está sano porque no le duele nada"}]
+  ]}
+ ]
+}

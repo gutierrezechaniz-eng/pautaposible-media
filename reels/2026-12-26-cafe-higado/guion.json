@@ -1,0 +1,28 @@
+{
+ "titulo": "Tu café y tu hígado",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {"id": "gancho", "lineas": [
+   ["narrador", "Si tú eres de los que no arranca sin su café, tu hígado tiene algo que decirte.",
+    {"tipo": "tarjetas", "textos": ["El café de la mañana", "El de media mañana", "El de después de comer"], "colores": ["#ffd166", "#ffb4a2", "#bfe3ff"]}],
+   ["higado", "Me gusta tu café. Y no lo digo solo yo.",
+    {"tipo": "organos", "estado": "sano", "foco": "higado", "zoom": [1.3, 1.9], "color": "#7fd6b5"}]
+  ]},
+  {"id": "dato", "lineas": [
+   ["narrador", "En casi medio millón de personas seguidas durante diez años, quienes tomaban café tuvieron un veinte por ciento menos de enfermedad del hígado.",
+    [{"tipo": "contador", "a": 494585, "etiqueta": "personas, 10 años", "color": "#bfe3ff", "fuente": "Kennedy et al., BMC Public Health 2021 (UK Biobank)", "grande": 200, "peso": 1},
+     {"tipo": "contador", "a": 20, "sufijo": " %", "etiqueta": "menos enfermedad del hígado", "color": "#7fd6b5", "fuente": "Kennedy et al., BMC Public Health 2021", "peso": 1.6}]],
+   ["narrador", "Pasó igual con el descafeinado y con el soluble. Es un estudio de observación: apunta bien, pero no lo demuestra.",
+    {"tipo": "tarjetas", "textos": ["Descafeinado", "Soluble", "Molido", "Apunta, no demuestra"], "colores": ["#ffd166", "#ffb4a2", "#bfe3ff", "#e9e6f7"]}]
+  ]},
+  {"id": "ojo", "lineas": [
+   ["higado", "Eso sí: el azúcar que le echas me llega a mí. Y el café no arregla todo lo demás.",
+    {"tipo": "organos", "estado": "refresco", "de": "sano", "foco": "higado", "zoom": [1.3, 1.7], "color": "#ffb4a2", "titulo": "Ojo con el azúcar"}],
+   ["narrador", "Tu gesto de hoy: tu café, con menos azúcar cada semana. Y sin pasarte: hasta unos cuatro al día.",
+    {"tipo": "gesto", "icono": "cafe", "titulo": "Menos azúcar · hasta 4 al día"}],
+   ["narrador", "Mándaselo a quien no arranca sin su café.",
+    {"tipo": "mandar", "quien": "quien no arranca sin su café"}]
+  ]}
+ ]
+}

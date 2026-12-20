@@ -14,8 +14,9 @@ function fondoColor(color, id, t) {
   return `<defs><pattern id="${id}" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="6" fill="${TINTA}" opacity=".09"/></pattern></defs>
     <rect width="${PV.w}" height="${PV.h}" fill="${color}"/><rect width="${PV.w}" height="${PV.h}" fill="url(#${id})"/>${rayos(PV.w / 2, 760, t)}`;
 }
+let INICIO = false; // primer plano: el rótulo ya se ve en el fotograma 0 (portada y primer segundo)
 function rotuloGrande(texto, y, p, color = '#fff', tam) {
-  const ent = ease(p / 0.12), s = tam || (texto.length > 22 ? 92 : texto.length > 14 ? 112 : 136);
+  const ent = INICIO ? 1 : ease(p / 0.12), s = tam || (texto.length > 22 ? 92 : texto.length > 14 ? 112 : 136);
   return `<div style="position:absolute;left:50%;top:${y}px;width:1000px;transform:translate(-50%,-50%) rotate(-2deg) scale(${0.6 + 0.4 * ent});opacity:${ent};text-align:center;font:400 ${s}px/1 Bangers,sans-serif;letter-spacing:3px;color:${color};-webkit-text-stroke:5px ${TINTA};text-shadow:9px 9px 0 ${TINTA}">${txt(texto.toUpperCase())}</div>`;
 }
 function nota(texto) { // fuente del dato, pequeña y legible
@@ -105,6 +106,24 @@ function plato(t, p) { // plato normal con media de verdura + zapatilla de paseo
   for (let i = 0; i < 7; i++) g += `<circle cx="${-60 - rnd(i) * 100}" cy="${-120 + i * 38}" r="${16 + rnd(i + 3) * 10}" fill="#2e8b57" stroke="${TINTA}" stroke-width="4"/>`;
   g += '</g>';
   if (k > 0) g += `<g transform="translate(${lerp(500, 260, k)} 230) rotate(${Math.sin(t * 6) * 8}) scale(${0.9 * k})"><path d="M-110,20 C-110,-40 -60,-60 -20,-50 L40,-20 C80,-5 120,0 130,30 L130,55 L-110,55 Z" fill="#4f9df7" stroke="${TINTA}" stroke-width="8" stroke-linejoin="round"/><rect x="-115" y="50" width="250" height="26" rx="12" fill="#fff" stroke="${TINTA}" stroke-width="7"/><text x="10" y="-80" text-anchor="middle" font-family="Bangers" font-size="58" fill="${TINTA}">15 MIN</text></g>`;
+  return g;
+}
+function taza(t, p) { // taza de café solo, con vapor, y azucarillo tachado
+  const k = ease((p - 0.25) / 0.3);
+  let g = `<ellipse cx="0" cy="190" rx="260" ry="46" fill="#fff" stroke="${TINTA}" stroke-width="9"/>`;
+  g += `<path d="M-170,-40 L170,-40 L140,170 Q0,205 -140,170 Z" fill="#fff" stroke="${TINTA}" stroke-width="10" stroke-linejoin="round"/>`;
+  g += `<path d="M170,0 C260,0 260,110 150,120" fill="none" stroke="${TINTA}" stroke-width="16"/><ellipse cx="0" cy="-40" rx="170" ry="30" fill="#6b3e26" stroke="${TINTA}" stroke-width="8"/>`;
+  for (let i = 0; i < 3; i++) { const y = -90 - ((t * 60 + i * 50) % 150); g += `<path d="M${-60 + i * 60},${y} q-25,-30 0,-60 q25,-30 0,-60" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity="${0.9 - ((t * 60 + i * 50) % 150) / 170}"/>`; }
+  if (k > 0) g += `<g transform="translate(330 -150) rotate(12) scale(${k})"><rect x="-70" y="-70" width="140" height="140" rx="14" fill="#fff" stroke="${TINTA}" stroke-width="9"/><text x="0" y="22" text-anchor="middle" font-family="Bangers" font-size="40" fill="${TINTA}">AZÚCAR</text><path d="M-95,-95 L95,95 M95,-95 L-95,95" stroke="#e23d3d" stroke-width="20" stroke-linecap="round"/></g>`;
+  return g;
+}
+function analitica(t, p) { // hoja de analítica con la pregunta por el hígado
+  const k = ease((p - 0.25) / 0.3);
+  let g = `<rect x="-230" y="-300" width="460" height="600" rx="26" fill="#fff" stroke="${TINTA}" stroke-width="10"/><rect x="-230" y="-300" width="460" height="90" rx="26" fill="#4f9df7" stroke="${TINTA}" stroke-width="10"/>`;
+  g += `<text x="0" y="-238" text-anchor="middle" font-family="Bangers" font-size="58" fill="#fff" letter-spacing="3">ANALÍTICA</text>`;
+  for (let i = 0; i < 6; i++) g += `<rect x="-180" y="${-170 + i * 66}" width="${200 + rnd(i) * 140}" height="22" rx="11" fill="#d9d4cc"/>`;
+  g += `<rect x="-200" y="${-170 + 3 * 66 - 22}" width="400" height="66" rx="12" fill="#ffe066" opacity="${k}"/><text x="0" y="${-170 + 3 * 66 + 22}" text-anchor="middle" font-family="Bangers" font-size="52" fill="${TINTA}" opacity="${k}">¿Y MI HÍGADO?</text>`;
+  if (k > 0) g += `<g transform="translate(250 230) rotate(${Math.sin(t * 3) * 6}) scale(${k})"><circle r="70" fill="#7fd6b5" stroke="${TINTA}" stroke-width="9"/><text x="0" y="26" text-anchor="middle" font-family="Bangers" font-size="80" fill="${TINTA}">?</text></g>`;
   return g;
 }
 function higadoSolo(graso, animo, t, boca = 0) {
@@ -225,6 +244,8 @@ const PLANO = {
     if (o.icono === 'movil') s += `<g transform="translate(540 900) rotate(${Math.sin(t * 2) * 3})">${movil(t, 1.25, ease(p / 0.8))}</g>`;
     else if (o.icono === 'etiqueta') s += `<g transform="translate(500 920) rotate(${Math.sin(t * 2) * 2 - 2})">${etiquetaNutri(t, p)}</g>`;
     else if (o.icono === 'plato') s += `<g transform="translate(540 900)">${plato(t, p)}</g>`;
+    else if (o.icono === 'cafe') s += `<g transform="translate(500 960)">${taza(t, p)}</g>`;
+    else if (o.icono === 'analitica') s += `<g transform="translate(520 950) rotate(${Math.sin(t * 2) * 2 - 2})">${analitica(t, p)}</g>`;
     else {
       s += `<g transform="translate(${lerp(540, 300, k)} 900) scale(${lerp(1.1, 0.8, k)}) rotate(${-k * 12})" opacity="${1 - k * 0.6}">${lata(1, t, 1)}</g>`;
       if (k > 0) s += `<path d="M420,900 L600,900 M560,860 L610,900 L560,940" fill="none" stroke="${TINTA}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="${k}"/>`;
@@ -291,6 +312,7 @@ window.render = (t) => {
   const pl = PLANOS.find((p) => t < p.fin) || PLANOS[PLANOS.length - 1];
   const d = pl.fin - pl.ini, p = clamp((t - pl.ini) / d, 0, 1), l = lineaActual(t);
   const fn = PLANO[pl.o.tipo] || PLANO.organos;
+  INICIO = pl.ini === 0 && t < 0.5;
   // Corte con golpe de cámara: entra un poco más grande y se asienta
   const golpe = 1 + 0.06 * (1 - ease((t - pl.ini) / 0.25));
   let html = `<div style="position:absolute;inset:0;transform:scale(${golpe});transform-origin:50% 45%">${fn(pl.o, p, t, d, l)}</div>`;
