@@ -117,6 +117,8 @@ Autorización para publicar y programar: **vigente** (Iván autoriza publicar y 
 | 2026-12-14 (lun) | Cinco Colores (anuncio 2, ahora en lunes) | El juego de la nevera: imprímelo y que lo marquen ellos | 18:00 | reels/2026-12-14-cinco-colores-nevera (pelicula.mp4, 39,7 s, 12 planos con capturas en un móvil) | 465990666 · REEL, narrador «santa», música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-12-16 (mié) | Minipelícula 3 · campaña «El azúcar que no ves» 3/4 | Una racha de comidas de Navidad y tu hígado | 18:00 | reels/2026-12-16-navidad-higado (pelicula.mp4, 42,0 s, 10 planos) | 465990702 · REEL, narrador y voz Kokoro del hígado, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 | 2026-12-19 (sáb) | Minipelícula 4 · campaña «El azúcar que no ves» 4/4 | El azúcar escondido en lo sano (lo «light» y la etiqueta) | 11:00 | reels/2026-12-19-azucar-escondido (pelicula.mp4, 36,6 s, 9 planos) | 465990760 · REEL, narrador y voces Kokoro, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-23 (mié) | Minipelícula 5 · campaña «Hígado graso» 1/4 | Tu hígado no duele (3 de cada 10 adultos; enzimas normales no lo descartan) | 18:00 | reels/2026-12-23-higado-no-duele (pelicula.mp4, 39,4 s, 9 planos) | 476737353 (antes 476737202 como TRIAL_REEL: Metricool quitó la colaboradora y se pasó a REEL) · REEL, narrador y voz Kokoro del hígado, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
+| 2026-12-26 (sáb) | Minipelícula 6 · campaña «Hígado graso» 2/4 | Tu café y tu hígado (UK Biobank: 21 % menos enfermedad del hígado; ojo con el azúcar) | 11:00 | reels/2026-12-26-cafe-higado (pelicula.mp4, 41,3 s, 8 planos) | 476737424 · REEL, narrador y voz Kokoro del hígado, música sintetizada, etiqueta de IA · colaboradora: ibangutierrezetxaniz |
 
 Reels de la semana: reel con voz (voz real de Iván, subtítulos palabra a palabra e ilustraciones propias), guiones en voz/GUIONES.md. Sustituyen a los reels automáticos sin voz en las mismas publicaciones de Metricool (ver tabla); los reel.mp4 sin voz se conservan como respaldo.
 
@@ -203,6 +205,20 @@ Cupo de noviembre en Metricool: 10 de 18 (6 publicadas + 4 de esta semana; apart
 3. Qué le pasa a tu hígado en una semana de comidas de Navidad (sin culpa: qué hacer el día después). Mándaselo a quien encadena cenas.
 4. El azúcar escondido en lo «sano» (yogures, cereales, zumos): la etiqueta en 10 segundos. Mándaselo a quien compra lo «light».
 Después: campañas de hígado graso (enero), tripa/SII y microbiota, y peso sin dietas milagro.
+
+## Plan · semana del 21 dic (tarea del domingo 20/12)
+| Día | Hora | Pieza | Estado |
+|---|---|---|---|
+| Lun 21/12 | — | — | sin publicación (Cinco Colores va el lunes 28/12) |
+| Mié 23/12 | 18:00 | Minipelícula «Tu hígado no duele» (`reels/2026-12-23-higado-no-duele`) | programado · 476737353 |
+| Sáb 26/12 | 11:00 | Minipelícula «Tu café y tu hígado» (`reels/2026-12-26-cafe-higado`) | programado · 476737424 |
+
+Cupo de diciembre: 10 de 18. Empieza la campaña 2 «Hígado graso». Cambios: el rótulo del primer plano ya se ve en el fotograma 0 (pendiente de la semana pasada) e iconos nuevos `cafe` y `analitica` en el plano `gesto`. Se probó el reel de prueba (TRIAL_REEL) el miércoles, pero Metricool quita la colaboradora en ese formato (y no lo comparte solo en el perfil), así que se dejó como REEL normal: si Iván quiere probarlo, sería sin colaboradora. Próximas: lun 28/12 Cinco Colores («¿cuánto es una ración para un niño?»); mié 30/12 y sáb 2/1, campaña 2 (3/4 y 4/4), por ejemplo «Qué le pasa al hígado cuando dejas el alcohol en enero» (sin repetir lo de las cañas del 4/12: centrarse en el mes entero) y «Hígado graso y diabetes tipo 2».
+
+## Métricas · semana del 14 dic (consultadas el 20/12/2026)
+- «El azúcar escondido en lo sano» (sáb 19, 1 día): 121 de alcance, 141 reproducciones, 0 me gusta; más de 3 s: **53,3 %** (el mejor de la cuenta, por encima del Nutri-Score, 52 %). «Una racha de comidas de Navidad y tu hígado» (mié 16): 133, 150 reproducciones, 0 me gusta; 37,1 %. Cinco Colores «El juego de la nevera» (lun 14): 21, 17,4 %.
+- Cerradas: «La prediabetes no duele» 143, 2 me gusta; «Un año de un refresco al día» 135, 2 me gusta, 1 envío. Seguidores: **42** (sin cambios en la semana; 0 ganados y 0 perdidos el 20/12). Envíos: 0.
+- Lectura: la retención sube con el gancho de tarjetas y un dato en la portada (53 %), pero el alcance lleva 2 semanas en 120-145 y no llegan seguidores ni envíos. Cinco Colores no funciona en Instagram (21 de alcance): conviene preguntar a Iván si seguir cada 15 días o dejarlo para historias y la web. Cambios: rótulo visible desde el fotograma 0 y temas con un hábito diario muy extendido (café) para que se envíe más. Si el 27/12 sigue igual, hace falta la cara de Iván (créditos) o probar el reel de prueba sin colaboradora.
 
 ## Plan · semana del 14 dic (tarea del domingo 13/12)
 | Día | Hora | Pieza | Estado |
@@ -306,6 +322,8 @@ Desde el 19/10, los carruseles de los lunes son la **serie de suplementos** y lo
 
 ## Temas usados
 
+- Minipelícula: tu hígado no duele (hígado graso en el 30 % de los adultos, Younossi 2023; enzimas normales no lo descartan, EASL 2024; gesto: preguntar al médico por el hígado, 23/12)
+- Minipelícula: tu café y tu hígado (UK Biobank, Kennedy 2021: 21 % menos enfermedad crónica del hígado, también descafeinado; EFSA: hasta 400 mg de cafeína/día; gesto: menos azúcar en el café, 26/12)
 - Cinco Colores, juego familiar de la web: hábitos de los más pequeños (28/11, anuncio 1)
 - Mito: huevo y colesterol
 - Mito: hidratos por la noche
