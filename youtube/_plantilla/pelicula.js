@@ -24,12 +24,12 @@ function nota(texto) { // fuente del dato, pequeña y legible
 }
 
 // ---------- Dibujos nuevos ----------
-function lata(abierta, t, s = 1) {
+function lata(abierta, t, s = 1, rotulo = 'REFRESCO') {
   let g = `<g transform="scale(${s})">`;
   g += `<rect x="-120" y="-200" width="240" height="400" rx="34" fill="#d62828" stroke="${TINTA}" stroke-width="9"/>`;
   g += `<rect x="-120" y="-150" width="240" height="40" fill="#b71c1c"/><rect x="-120" y="110" width="240" height="40" fill="#b71c1c"/>`;
   g += `<path d="M-120,-20 C-40,-70 40,30 120,-20 L120,40 C40,90 -40,-10 -120,40 Z" fill="#fff" opacity=".95"/>`;
-  g += `<text x="0" y="-55" text-anchor="middle" font-family="Bangers" font-size="62" fill="#fff" letter-spacing="3">REFRESCO</text>`;
+  g += `<text x="0" y="-55" text-anchor="middle" font-family="Bangers" font-size="62" fill="#fff" letter-spacing="3">${rotulo}</text>`;
   g += `<text x="0" y="95" text-anchor="middle" font-family="Bangers" font-size="44" fill="#fff" letter-spacing="2">330 ML</text>`;
   g += `<rect x="-92" y="-196" width="30" height="392" fill="#fff" opacity=".18"/>`;
   g += `<ellipse cx="0" cy="-200" rx="118" ry="22" fill="#c9ccd1" stroke="${TINTA}" stroke-width="7"/>`;
@@ -173,10 +173,10 @@ const PLANO = {
     let s = `<svg width="${PV.w}" height="${PV.h}" style="position:absolute;inset:0">${fondoColor(o.color || '#bfe3ff', 'fc', t)}`;
     if (o.cubos) s += lluviaCubos(t, p, o.cubos);
     if (o.icono === 'calendario') {
-      const dia = Math.max(1, Math.round(lerp(1, 365, k)));
+      const dia = Math.max(1, Math.round(lerp(1, o.hasta || 365, k)));
       s += `<g transform="translate(540 1000) rotate(-3)"><rect x="-190" y="-170" width="380" height="330" rx="30" fill="#fff" stroke="${TINTA}" stroke-width="9"/><rect x="-190" y="-170" width="380" height="90" rx="30" fill="#e23d3d" stroke="${TINTA}" stroke-width="9"/>
         <text x="0" y="-108" text-anchor="middle" font-family="Bangers" font-size="54" fill="#fff" letter-spacing="3">DÍA</text><text x="0" y="90" text-anchor="middle" font-family="Bangers" font-size="170" fill="${TINTA}">${dia}</text></g>`;
-      for (let i = 0; i < 8; i++) { const kk = ((t * 0.9) + rnd(i)) % 1; s += `<g transform="translate(${130 + rnd(i + 1) * 820} ${1280 - kk * 500}) rotate(${kk * 200}) scale(.7)" opacity="${1 - kk}">${lata(1, t, 0.35)}</g>`; }
+      if (o.latas !== false) for (let i = 0; i < 8; i++) { const kk = ((t * 0.9) + rnd(i)) % 1; s += `<g transform="translate(${130 + rnd(i + 1) * 820} ${1280 - kk * 500}) rotate(${kk * 200}) scale(.7)" opacity="${1 - kk}">${lata(1, t, 0.35)}</g>`; }
     }
     s += `</svg>`;
     s += `<div style="position:absolute;left:0;right:0;top:${o.cubos || o.icono ? 330 : 560}px;text-align:center;transform:rotate(-2deg) scale(${0.9 + 0.1 * Math.sin(Math.min(1, p / 0.7) * Math.PI)})">
@@ -247,7 +247,7 @@ const PLANO = {
     else if (o.icono === 'cafe') s += `<g transform="translate(500 960)">${taza(t, p)}</g>`;
     else if (o.icono === 'analitica') s += `<g transform="translate(520 950) rotate(${Math.sin(t * 2) * 2 - 2})">${analitica(t, p)}</g>`;
     else {
-      s += `<g transform="translate(${lerp(540, 300, k)} 900) scale(${lerp(1.1, 0.8, k)}) rotate(${-k * 12})" opacity="${1 - k * 0.6}">${lata(1, t, 1)}</g>`;
+      s += `<g transform="translate(${lerp(540, 300, k)} 900) scale(${lerp(1.1, 0.8, k)}) rotate(${-k * 12})" opacity="${1 - k * 0.6}">${lata(1, t, 1, o.lata || 'REFRESCO')}</g>`;
       if (k > 0) s += `<path d="M420,900 L600,900 M560,860 L610,900 L560,940" fill="none" stroke="${TINTA}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="${k}"/>`;
       if (k > 0) s += `<g transform="translate(790 920) scale(${1.15 * k})">${vaso(t, 1)}</g>`;
     }

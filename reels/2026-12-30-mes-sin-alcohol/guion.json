@@ -1,0 +1,30 @@
+{
+ "titulo": "Un mes sin alcohol y tu cuerpo",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {"id": "gancho", "lineas": [
+   ["narrador", "Si tú eres de los que dice «en enero, nada de alcohol», mira lo que puede pasar en un mes.",
+    {"tipo": "tarjetas", "textos": ["Enero", "31 días", "Sin alcohol"], "colores": ["#bfe3ff", "#ffd166", "#7fd6b5"]}],
+   ["higado", "Por fin. Llevo todas las fiestas eliminando alcohol antes que nada.",
+    {"tipo": "organos", "estado": "canas", "foco": "higado", "zoom": [1.3, 1.9], "color": "#ffb4a2"}]
+  ]},
+  {"id": "dato", "lineas": [
+   ["narrador", "En un estudio, personas que bebían cada semana dejaron el alcohol durante un mes.",
+    {"tipo": "contador", "a": 31, "icono": "calendario", "hasta": 31, "latas": false, "etiqueta": "un mes sin alcohol", "color": "#bfe3ff", "fuente": "Mehta et al., BMJ Open 2018"}],
+   ["narrador", "Su resistencia a la insulina bajó casi un veintiséis por ciento. Y también bajaron la tensión y un poco el peso.",
+    [{"tipo": "contador", "a": 26, "sufijo": " %", "etiqueta": "menos resistencia a la insulina", "color": "#7fd6b5", "fuente": "Mehta et al., BMJ Open 2018 (−25,9 %)", "peso": 1.6},
+     {"tipo": "tarjetas", "textos": ["Menos tensión", "Algo menos de peso"], "colores": ["#ffd166", "#ffb4a2"], "peso": 1}]],
+   ["narrador", "Es un estudio pequeño, pero va en la línea de la OMS: con el alcohol, cuanto menos, mejor.",
+    {"tipo": "tarjetas", "textos": ["Estudio pequeño", "OMS", "Cuanto menos, mejor"], "colores": ["#e9e6f7", "#ffd166", "#7fd6b5"]}]
+  ]},
+  {"id": "gesto", "lineas": [
+   ["higado", "Y cuando el alcohol se va, yo por fin puedo dedicarme a lo mío.",
+    {"tipo": "organos", "estado": "sinalcohol", "de": "canas", "foco": "higado", "zoom": [1.3, 1.7], "color": "#7fd6b5", "titulo": "Respiro"}],
+   ["narrador", "Tu gesto de hoy: un enero sin alcohol, con agua con gas en vez de caña. Si bebes mucho a diario, habla antes con tu médico.",
+    {"tipo": "gesto", "titulo": "Enero sin alcohol", "lata": "CERVEZA"}],
+   ["narrador", "Mándaselo a quien dice: este enero, lo dejo.",
+    {"tipo": "mandar", "quien": "quien dice «este enero lo dejo»"}]
+  ]}
+ ]
+}

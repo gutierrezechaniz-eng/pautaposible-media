@@ -1,0 +1,28 @@
+{
+ "titulo": "Hígado graso y diabetes tipo 2",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {"id": "gancho", "lineas": [
+   ["narrador", "Si tú o alguien de tu casa tiene diabetes tipo 2, su hígado tiene algo que contarle.",
+    {"tipo": "tarjetas", "textos": ["Diabetes tipo 2", "Y tu hígado", "¿Qué tienen que ver?"], "colores": ["#bfe3ff", "#ffb4a2", "#ffd166"]}],
+   ["narrador", "Más de la mitad de las personas con diabetes tipo 2 tiene hígado graso. En Europa, casi siete de cada diez.",
+    [{"tipo": "contador", "a": 55, "sufijo": " %", "etiqueta": "con diabetes tipo 2 tiene hígado graso", "color": "#ffb4a2", "fuente": "Younossi et al., J Hepatol 2019 (80 estudios)", "peso": 1.3},
+     {"tipo": "contador", "a": 68, "sufijo": " %", "etiqueta": "en Europa", "color": "#ffd166", "fuente": "Younossi et al., J Hepatol 2019", "peso": 1}]]
+  ]},
+  {"id": "circulo", "lineas": [
+   ["higado", "Cuando me lleno de grasa, la insulina me hace menos caso y suelto más azúcar a la sangre.",
+    {"tipo": "organos", "estado": "higadograso", "foco": "higado", "zoom": [1.3, 1.8], "color": "#ffb4a2"}],
+   ["pancreas", "Y a mí me toca fabricar más insulina. Es un círculo que se alimenta solo.",
+    {"tipo": "organos", "estado": "resistencia", "de": "higadograso", "foco": "pancreas", "zoom": [1.3, 1.8], "color": "#ffd166", "titulo": "Un círculo"}],
+   ["narrador", "La buena noticia: el círculo también gira al revés. Moverte más reduce la grasa del hígado, incluso sin bajar mucho de peso.",
+    {"tipo": "antesdespues", "antes": "Sentado", "despues": "Moviéndote", "titulo": "Al revés también", "fuente": "Guía EASL-EASD-EASO 2024"}]
+  ]},
+  {"id": "gesto", "lineas": [
+   ["narrador", "Tu gesto de hoy: si tienes diabetes, pide a tu médico que calcule tu índice FIB-4. Sale de una analítica normal.",
+    {"tipo": "gesto", "icono": "analitica", "titulo": "Pide tu FIB-4"}],
+   ["narrador", "Mándaselo a quien tiene diabetes tipo 2.",
+    {"tipo": "mandar", "quien": "quien tiene diabetes tipo 2"}]
+  ]}
+ ]
+}

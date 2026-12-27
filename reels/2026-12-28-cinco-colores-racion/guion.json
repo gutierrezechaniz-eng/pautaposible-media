@@ -1,0 +1,32 @@
+{
+ "titulo": "Cinco Colores: ¿cuánto es una ración para un niño?",
+ "vertical": true,
+ "pelicula": true,
+ "escenas": [
+  {"id": "gancho", "lineas": [
+   ["narrador", "Si alguna vez has peleado con tu hijo para que se termine el plato, esto te interesa.",
+    {"tipo": "tarjetas", "textos": ["¡Termínatelo!", "No puedo más", "¿Cuánto es suficiente?"], "colores": ["#ff8fab", "#ffd166", "#bfe3ff"]}],
+   ["narrador", "Una ración de fruta o verdura para un adulto son unos ochenta gramos.",
+    {"tipo": "contador", "a": 80, "sufijo": " g", "etiqueta": "una ración de adulto", "color": "#ffb4a2", "fuente": "NHS, 5 A Day portion sizes"}]
+  ]},
+  {"id": "mano", "lineas": [
+   ["narrador", "Pero la de un niño es más pequeña: lo que le cabe en la palma de su mano.",
+    {"tipo": "tarjetas", "textos": ["Su mano", "Su palma", "Su ración"], "colores": ["#7fd6b5", "#ffd166", "#ff8fab"]}],
+   ["narrador", "Lo que sí es igual es el número: al menos cinco al día, como los mayores.",
+    {"tipo": "contador", "a": 5, "etiqueta": "raciones de fruta y verdura al día", "color": "#7fd6b5", "fuente": "NHS 5 A Day · OMS"}]
+  ]},
+  {"id": "juego", "lineas": [
+   ["narrador", "En Cinco Colores, cada ración llena una casilla de su color.",
+    {"tipo": "captura", "src": "capturas/tablero.jpg", "titulo": "Una casilla por ración", "sello": "Gratis", "color": "#bfe3ff"}],
+   ["narrador", "Y con una cuenta gratis, las recetas de la web calculan la ración de cada uno.",
+    [{"tipo": "captura", "src": "capturas/recetas.jpg", "titulo": "Recetas", "color": "#ffd166"},
+     {"tipo": "captura", "src": "capturas/app-receta.jpg", "titulo": "Su ración", "sello": "Cuenta gratis", "color": "#ffb4a2", "giro": 3}]],
+   ["narrador", "Tu gesto de hoy: antes de servir, mira su palma.",
+    {"tipo": "gesto", "icono": "plato", "titulo": "Su ración cabe en su palma"}]
+  ]},
+  {"id": "cierre", "lineas": [
+   ["narrador", "Mándaselo a quien siempre dice: termínate el plato.",
+    {"tipo": "mandar", "quien": "quien siempre dice «termínate el plato»", "pie": "pautaposible.es/cinco-colores"}]
+  ]}
+ ]
+}
