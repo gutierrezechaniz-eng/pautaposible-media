@@ -8,16 +8,20 @@ import {
 import {
   addDoc,
   collection,
+  deleteField,
   doc,
   getDoc,
   getDocs,
   getFirestore,
+  FieldPath,
   limit,
   onSnapshot,
   orderBy,
   query,
   serverTimestamp,
   setDoc,
+  where,
+  writeBatch,
 } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-firestore.js";
 import {
   calculateNutrition,
@@ -40,6 +44,9 @@ import {
   startSession,
 } from "/app/moverme.js";
 import { ACHIEVEMENTS, WEEK_CHALLENGE_DAYS, computeStats, dayId, isUnlocked, newAchievements, nextStep, recommendedLevel, weekStart } from "/app/logros.js";
+
+import { initMyMenu } from "/app/mi-menu.js";
+import { initMenuPanel } from "/app/panel-menu.js";
 
 const db = getFirestore(firebaseApp);
 const CARE_API_BASE = "https://pauta-posible-files.gutierrezechaniz.chatgpt.site";
@@ -1427,13 +1434,106 @@ function renderHistory(container, days) {
   });
 }
 
-function beginProfessionalWorkspace() {
-  showView("professional");
+/* ---------- Menú semanal: espacio de la persona y panel (menu.js, mi-menu.js, panel-menu.js) ---------- */
+// Cambia un día del registro sin tocar lo demás. updater recibe el día guardado y devuelve los campos nuevos.
+async function saveDayFields(id, updater) {
+  if (!state.user) throw new Error("Sin sesión");
+  const ref = doc(db, "users", state.user.uid, "dailyNutrition", id);
+  const snapshot = await getDoc(ref);
+  const saved = snapshot.exists() ? snapshot.data() : {};
+  const fields = updater(saved);
+  await setDoc(ref, { day: id, ...fields, updatedAt: serverTimestamp() }, { merge: true });
+  await setDoc(doc(db, "users", state.user.uid), { lastActiveAt: serverTimestamp(), updatedAt: serverTimestamp() }, { merge: true });
+  const next = { ...saved, id, day: id, ...fields };
+  state.days = [next, ...state.days.filter((day) => (day.day || day.id) !== id)].sort((a, b) => (b.day || b.id).localeCompare(a.day || a.id));
+  renderMeals(document.querySelector("#meal-list"), todayDoc().meals || []);
+  renderHistory(document.querySelector("#client-history"), state.days.slice(0, 14));
+  refreshStats();
+}
+
+const myMenu = initMyMenu({
+  today: todayId,
+  uid: () => state.user?.uid,
+  userData: () => state.userData,
+  days: () => state.days,
+  target: () => currentNutritionTarget(),
+  hasCare: () => userHasCare(state.userData || {}),
+  saveDay: saveDayFields,
+  saveUser: async (fields) => {
+    await setDoc(doc(db, "users", state.user.uid), { ...fields, updatedAt: serverTimestamp() }, { merge: true });
+    Object.assign(state.userData, fields);
+  },
+  saveWeight: async (date, weight) => {
+    await setDoc(doc(db, "users", state.user.uid, "progressMeasurements", date), { date, weight, updatedAt: serverTimestamp() }, { merge: true });
+    loadClientProgress();
+  },
+  goToWeek: () => showTab("comida"),
+  openRecipe: (slug) => {
+    showTab("comida");
+    const select = document.querySelector("#personal-recipe-select");
+    select.value = slug;
+    renderPersonalRecipe();
+    document.querySelector("#personal-recipe-calculator").scrollIntoView({ block: "start" });
+  },
+  toast: (text, icon) => showToast(text, icon),
+});
+
+const menuPanel = initMenuPanel({
+  uid: () => state.user?.uid,
+  clients: () => state.professionalClients,
+  today: todayId,
+  hasCare: userHasCare,
+  unread: hasUnreadClientMessage,
+  open: (client) => {
+    openProfessionalClient(client);
+    document.querySelector("#professional-detail").scrollIntoView({ block: "start" });
+  },
+  // 35 días: lo que necesita el cumplimiento de las últimas cuatro semanas.
+  loadDays: async (uid) => {
+    const snapshot = await getDocs(query(collection(db, "users", uid, "dailyNutrition"), orderBy("day", "desc"), limit(35)));
+    return snapshot.docs.map((item) => ({ id: item.id, ...item.data() }));
+  },
+  store: {
+    // La semana entera se sustituye (no se mezcla con la anterior): por eso va con mergeFields.
+    publishWeek: async (uid, week, oldStarts) => {
+      const batch = writeBatch(db);
+      const fields = { nutritionWeeks: { [week.start]: week }, menuPublishedAt: serverTimestamp(), updatedAt: serverTimestamp() };
+      oldStarts.forEach((id) => { fields.nutritionWeeks[id] = deleteField(); });
+      batch.set(doc(db, "users", uid), fields, {
+        mergeFields: [...[week.start, ...oldStarts].map((id) => new FieldPath("nutritionWeeks", id)), "menuPublishedAt", "updatedAt"],
+      });
+      batch.set(doc(db, "users", uid, "professionalNotes", `menu-${week.start}`), { kind: "menu_week", ...week, professionalId: state.user.uid, updatedAt: serverTimestamp() });
+      await batch.commit();
+    },
+    saveUser: (uid, fields) => setDoc(doc(db, "users", uid), { ...fields, updatedAt: serverTimestamp() }, { merge: true }),
+    loadTemplates: async () => {
+      const snapshot = await getDocs(query(collection(db, "users", state.user.uid, "professionalNotes"), where("kind", "==", "menu_template")));
+      return snapshot.docs.map((item) => ({ id: item.id.replace(/^plantilla-/, ""), ...item.data() }))
+        .sort((a, b) => a.name.localeCompare(b.name, "es"));
+    },
+    saveTemplate: (id, data) => setDoc(doc(db, "users", state.user.uid, "professionalNotes", `plantilla-${id}`), { ...data, createdAt: serverTimestamp() }),
+  },
+});
+
+function showProfessionalOverview() {
   state.selectedClientId = null;
   stopChat("pro");
+  menuPanel.close();
   document.querySelector("#pro-chat-section").classList.add("hidden");
-  document.querySelector("#professional-empty").classList.remove("hidden");
   document.querySelector("#professional-detail").classList.add("hidden");
+  document.querySelector("#pro-overview").classList.remove("hidden");
+  renderProfessionalClientList();
+  menuPanel.renderOverview();
+}
+
+document.querySelector("#open-overview").addEventListener("click", () => {
+  showProfessionalOverview();
+  document.querySelector("#pro-overview").scrollIntoView({ block: "start" });
+});
+
+function beginProfessionalWorkspace() {
+  showView("professional");
+  showProfessionalOverview();
   if (state.stopClientListener) state.stopClientListener();
   const listQuery = query(collection(db, "users"));
   state.stopClientListener = onSnapshot(listQuery, (snapshot) => {
@@ -1441,6 +1541,7 @@ function beginProfessionalWorkspace() {
     state.professionalClients = snapshot.docs.map((item) => ({ id: item.id, ...item.data({ serverTimestamps: "estimate" }) }));
     const pendingIds = new Set(snapshot.docs.filter((item) => item.metadata?.hasPendingWrites).map((item) => item.id));
     renderProfessionalClientList();
+    menuPanel.refresh();
     const selected = state.professionalClients.find((item) => item.id === state.selectedClientId);
     if (selected && !views.professional.classList.contains("hidden")) syncProChat(selected);
     refreshProReadMark(pendingIds);
@@ -1658,7 +1759,7 @@ async function openProfessionalClient(client) {
   state.selectedClientId = client.id;
   if (switching) resetProfessionalDrafts(client);
   renderProfessionalClientList();
-  document.querySelector("#professional-empty").classList.add("hidden");
+  document.querySelector("#pro-overview").classList.add("hidden");
   document.querySelector("#professional-detail").classList.remove("hidden");
   document.querySelector("#detail-name").textContent = client.profile?.name || "Perfil pendiente";
   document.querySelector("#detail-email").textContent = client.email || "Sin correo";
@@ -1671,6 +1772,7 @@ async function openProfessionalClient(client) {
   activateButton.textContent = client.careStatus === "active" ? "Seguimiento activo" : "Activar seguimiento";
   setMessage(document.querySelector("#care-message"));
   renderProfileFacts(client);
+  menuPanel.open(client);
   syncProChat(client);
   const reviewFrequency = client.reviewFrequency || "weekly";
   document.querySelector("#review-frequency").value = reviewFrequency;
@@ -1719,7 +1821,10 @@ document.querySelector("#activate-care").addEventListener("click", async () => {
     button.disabled = true;
     setMessage(message, "Seguimiento activado.");
     renderProfessionalClientList();
-    if (state.selectedClientId === client.id) syncProChat(client);
+    if (state.selectedClientId === client.id) {
+      syncProChat(client);
+      menuPanel.open(client);
+    }
   } catch (error) {
     setMessage(message, "No se ha podido activar el seguimiento.", "error");
     setBusy(button, false, "", "Activar seguimiento");
@@ -1791,6 +1896,7 @@ async function persistReviewSettings(client) {
   Object.assign(client, settings);
   if (state.selectedClientId === client.id) {
     renderProfileFacts(client);
+    menuPanel.open(client);
     updateNextCheck(state.selectedClientMeasurements);
     updateReviewCalendarLink(client);
   }
@@ -2381,6 +2487,7 @@ async function routeAuthenticatedUser(user) {
         renderPersonalRecipe();
         refreshStats();
       }
+      myMenu.render();
       if (hasCare && (previous.careStatus !== state.userData.careStatus || previous.serviceMode !== mode)) {
         loadCarePlans(user.uid, "#client-care-plan");
       }
@@ -2406,6 +2513,8 @@ onAuthStateChanged(auth, async (user) => {
     state.stopUserListener = null;
   }
   const wasSignedIn = Boolean(state.user);
+  menuPanel.forget();
+  myMenu.reset();
   state.selectedClientId = null;
   stopChat("client", { forget: true });
   stopChat("pro", { forget: true });
@@ -2466,6 +2575,7 @@ function refreshStats() {
   renderWeeksChart(state.stats);
   renderAchievements(state.stats);
   saveNewAchievements(state.stats);
+  myMenu.render();
 }
 
 function setRing(element, percent) {

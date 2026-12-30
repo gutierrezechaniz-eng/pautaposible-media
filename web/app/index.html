@@ -145,7 +145,7 @@
         <label class="field"><span>Peso actual (kg)</span><input id="profile-weight" type="number" min="35" max="300" step="0.1" required></label>
         <label class="field"><span>Objetivo</span><select id="profile-goal" required><option value="">Selecciona</option><option value="improveHealth">Mejorar mi salud</option><option value="maintain">Mantenerme</option><option value="loseFat">Perder grasa</option><option value="gainMuscle">Ganar masa muscular</option></select></label>
         <label class="field"><span>Actividad habitual</span><select id="profile-activity" required><option value="">Selecciona</option><option value="low">Baja</option><option value="moderate">Moderada</option><option value="high">Alta</option></select></label>
-        <label class="field span-two"><span>Móvil para avisos por WhatsApp (opcional)</span><input id="profile-whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 123 456" pattern="[+0-9 ().-]{9,20}" maxlength="20"><small class="field-help">Solo para avisarte de que tienes un mensaje nuevo en tu espacio. El aviso nunca incluye el contenido del mensaje. Déjalo vacío si no lo quieres.</small></label>
+        <label class="field span-two"><span>Móvil para avisos por WhatsApp (opcional)</span><input id="profile-whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 123 456" pattern="[+0-9 ().-]{9,20}" maxlength="20"><small class="field-help">Para avisarte de mensajes, menús y revisiones de tu seguimiento. El aviso nunca incluye tus datos de salud. Déjalo vacío si no lo quieres.</small></label>
         <p id="profile-message" class="form-message span-two hidden" role="status"></p>
         <div class="form-actions span-two"><button class="button primary" type="submit">Guardar y entrar</button></div>
       </form>
@@ -180,6 +180,9 @@
           <button class="button ghost sign-out" type="button">Cerrar sesión</button>
         </div>
       </div>
+
+        <section id="checkin-card" class="surface checkin-card hidden" aria-label="Tu revisión"></section>
+        <section id="menu-today" class="surface menu-card hidden" aria-label="Tu menú de hoy"></section>
 
         <section class="today-board" aria-label="Tu resumen de hoy">
           <article class="surface today-rings">
@@ -253,6 +256,7 @@
       </div>
 
       <div id="panel-comida" class="tab-panel hidden" data-panel="comida">
+        <section id="menu-week" class="surface menu-card hidden" aria-label="Mi menú de la semana" tabindex="-1"></section>
         <div class="client-grid">
           <article class="surface">
             <div class="section-title"><div><p class="eyebrow">Registro diario</p><h2>Añadir una comida</h2></div></div>
@@ -429,6 +433,7 @@
           <p>Cuentas, solicitudes e historial reunidos en un solo lugar.</p>
         </div>
         <button id="open-my-progress" class="button primary wide panel-my-progress" type="button">Mi app: diario y escáner</button>
+        <button id="open-overview" class="button secondary wide panel-my-progress" type="button">A quién mirar hoy</button>
         <div id="care-request-alert" class="care-request-alert hidden" role="status">
           <button id="open-care-request" type="button">
             <span class="care-request-icon" aria-hidden="true">!</span>
@@ -442,11 +447,7 @@
       </aside>
 
       <section class="professional-main">
-        <div id="professional-empty" class="professional-empty">
-          <div class="empty-illustration" aria-hidden="true">P</div>
-          <h2>Selecciona una persona</h2>
-          <p>Aquí podrás consultar su ficha, evolución y notas de seguimiento.</p>
-        </div>
+        <div id="pro-overview" class="pro-overview"></div>
         <div id="professional-detail" class="hidden">
           <div class="detail-heading">
             <div><p id="detail-status" class="eyebrow">Seguimiento solicitado</p><h1 id="detail-name">Persona</h1><p id="detail-email"></p></div>
@@ -456,6 +457,8 @@
             </div>
           </div>
           <div id="detail-profile" class="profile-facts"></div>
+          <article id="menu-follow" class="surface menu-follow hidden"></article>
+          <article id="menu-planner" class="surface menu-planner hidden"></article>
           <section id="pro-chat-section" class="surface chat-card hidden" aria-labelledby="pro-chat-title">
           <div class="chat-head">
             <span id="pro-chat-initials" class="chat-ini" aria-hidden="true">P</span>
@@ -499,10 +502,10 @@
           </section>
           <article class="surface care-plan-editor">
             <div class="section-title care-plan-heading">
-              <div><p class="eyebrow">Contenido para la persona</p><h2>Publicar menú y pautas</h2></div>
+              <div><p class="eyebrow">Contenido para la persona</p><h2>Publicar documentos y pautas</h2></div>
               <button id="care-plan-template" class="button secondary" type="button">Usar plantilla de 7 días</button>
             </div>
-            <p class="section-copy">La persona lo verá al iniciar sesión. Puedes añadir varios documentos, una tabla pegada, pautas o combinarlo todo.</p>
+            <p class="section-copy">La persona lo verá al iniciar sesión. El menú de cada semana se hace arriba, en «Menú semanal»; aquí van los PDF, las pautas y cualquier otro documento.</p>
             <form id="care-plan-form">
               <div class="review-settings care-followup-settings" aria-label="Configuración y aviso de la próxima revisión">
                 <label class="field"><span>Periodicidad del seguimiento</span><select id="review-frequency"><option value="weekly">Semanal</option><option value="biweekly">Quincenal</option><option value="monthly">Mensual</option></select></label>
@@ -589,6 +592,7 @@
       <p id="scanner-note" class="scanner-note"></p>
     </div>
   </div>
+  <dialog id="meal-dialog" class="meal-dialog" aria-labelledby="meal-dialog-title"></dialog>
   <script type="module" src="/app/app.js"></script>
 </body>
 </html>
