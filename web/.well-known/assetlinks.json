@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "es.pautaposible.app",
+      "sha256_cert_fingerprints": [
+        "5E:12:5E:B3:81:A2:0E:5B:FF:69:E8:70:62:8B:D0:5E:21:EA:47:E2:FE:05:3F:C2:41:38:31:BA:67:4F:B8:31"
+      ]
+    }
+  }
+]
